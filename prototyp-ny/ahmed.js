@@ -1,9 +1,9 @@
-/* Ahmed – chattbubbla för Husverket-prototypen.
-   Svarar bara med frågor och svar som redan står på sajten (husverket/ahmed.json, byggs av _bygg-undersidor.py).
+/* Ahmed – chattbubbla för prototypen.
+   Svarar bara med frågor och svar som redan står på sajten (hus/ahmed.json, byggs av _bygg-undersidor.py).
    Hittar han inget säkert svar hänvisar han till kontaktsidan i stället för att gissa. */
 (function () {
   if (window.__ahmed) return; window.__ahmed = 1;
-  var BAS = 'prototyp-ny/husverket/';
+  var BAS = 'prototyp-ny/hus/';
   var FORSLAG = ['Behöver jag bygglov?', 'Vad kostar ett attefallshus?', 'Hur lång tid tar det?', 'Vad ingår i priset?'];
   var STOPP = ('och att det som en på är av för med till den har de inte om ett vi jag du man kan ska får vad hur var vilken vilka vilket '
     + 'när finns mitt min mina ni er era ert hus huset husen sig så eller men från ha behöver behövs måste vill skulle gör göra').split(' ');
@@ -135,7 +135,7 @@
         fran('Det kan vi inte svara säkert på. Ställ frågan till oss på <a href="' + BAS + 'kontakt.html">kontaktsidan</a> eller <a href="' + BAS + 'offert.html">begär en offert</a>, så svarar en av oss.');
         chips(FORSLAG.filter(function (x) { return x !== q; }).slice(0, 3)); return;
       }
-      fran(bast.d.a, bast.d.s.indexOf('som-husverket') < 0 ? bast.d : null);
+      fran(bast.d.a, bast.d.s.indexOf('som-hus') < 0 ? bast.d : null);
       var fler = res.slice(1).filter(function (r) { return r.p > bast.p * 0.55 && r.d.q !== bast.d.q; }).slice(0, 2).map(function (r) { return r.d.q; });
       chips(fler);
     }

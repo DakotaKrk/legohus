@@ -41,7 +41,7 @@
   });
 })();
 
-/* Husverket modellsida: tumnaglar byter huvudbild, priset följer valt paket */
+/* Legohus modellsida: tumnaglar byter huvudbild, priset följer valt paket */
 (function(){
   var bild = document.querySelector('.hv-huvudbild img');
   document.querySelectorAll('.hv-tumme').forEach(function(t){

@@ -11,7 +11,7 @@
   var TEMA = {
     alvsbyhus:    { prim: '#2f6a4c', fokus: '#24553c', acc: '#e8b85c', yta: '#f7f6f1', svag: '#eeede5', scen: '#eeede5', text: '#1f3a2d', rub: '"Poppins",sans-serif', f: '"Overpass",system-ui,sans-serif', r: '16px' },
     fiskarheden:  { prim: '#3f6650', fokus: '#2e4a3c', acc: '#b8664a', yta: '#f4efe6', svag: '#e4ece3', scen: '#eef2ec', text: '#2e3832', rub: '"Nunito Sans",system-ui,sans-serif', f: '"Lato",system-ui,sans-serif', r: '6px' },
-    husverket:    { prim: '#3d2c21', fokus: '#3d2c21', acc: '#a4552f', yta: '#f7efe4', svag: '#efe2d1', scen: '#f3ebe0', text: '#3d2c21', rub: '"Jost",sans-serif', f: '"DM Sans",system-ui,sans-serif', r: '8px' },
+    hus:    { prim: '#3d2c21', fokus: '#3d2c21', acc: '#a4552f', yta: '#f7efe4', svag: '#efe2d1', scen: '#f3ebe0', text: '#3d2c21', rub: '"Jost",sans-serif', f: '"DM Sans",system-ui,sans-serif', r: '8px' },
     myresjohus:   { prim: '#00524d', fokus: '#003f3b', acc: '#cdece2', yta: '#ececE7', svag: '#e4e4de', scen: '#e7e7e1', text: '#403d3d', rub: '"Libre Caslon Text",Georgia,serif', f: '"Inter",system-ui,sans-serif', r: '4px' },
     sommarnojen:  { prim: '#7d2304', fokus: '#5c1a03', acc: '#ece2d7', yta: '#fffaf6', svag: '#f4ece3', scen: '#f4ece3', text: '#2b2420', rub: '"Hanken Grotesk",system-ui,sans-serif', f: '"Hanken Grotesk",system-ui,sans-serif', r: '4px' },
     sorselestugan:{ prim: '#008869', fokus: '#006b53', acc: '#7fb800', yta: '#f7f7f7', svag: '#f0f0f0', scen: '#eef2f0', text: '#2a2b2a', rub: '"Montserrat",system-ui,sans-serif', f: '"Montserrat",system-ui,sans-serif', r: '8px' }
@@ -218,10 +218,10 @@ document.addEventListener('click', function (e) {
   history.replaceState(null, '', location.pathname + location.search + '#' + id);
 });
 
-/* Husverket: mejllänkar öppnar mejlprogrammet som vanligt och kopierar dessutom adressen,
+/* Legohus: mejllänkar öppnar mejlprogrammet som vanligt och kopierar dessutom adressen,
    så att den som saknar mejlprogram på datorn ändå kan klistra in den i sin webbmejl */
 (function () {
-  if (!/prototyp-ny\/(som-)?husverket/.test(location.pathname)) return;
+  if (!/prototyp-ny\/(som-)?hus/.test(location.pathname)) return;
   var ruta, tid;
   function visa(text) {
     if (!ruta) {
