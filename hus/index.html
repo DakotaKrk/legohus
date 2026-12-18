@@ -797,6 +797,37 @@ html body .hero h1,html body .kol__topp h2,html body main h2{font-weight:400!imp
 .huvud:not(.fast){background:rgba(20,22,18,.16)!important;box-shadow:0 1px 0 rgba(255,255,255,.12)!important}
 .huvud.fast{background:rgba(253,252,243,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
 </style>
+<style>/* Startsidan (2026-12-18): rad med tre löften under toppbilden och köksavsnittet i ny layout. Rad med tre löften + redaktionell sektion. Gäller bara .nk-* */
+.nk-inre{max-width:1280px;margin:0 auto;padding:0 6vw;box-sizing:content-box}
+.nk-etikett{font:500 14px/1.3 var(--text)!important;color:#7a7a6c!important;margin:0 0 10px!important;letter-spacing:0;text-transform:none}
+.nk-rad{background:#fdfcf3;padding:0}
+.nk-rad__g{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #dcd8c3}
+.nk-rad__g>div{padding:34px 32px 38px 0}
+.nk-rad__g>div+div{padding-left:32px;border-left:1px solid #dcd8c3}
+.nk-rad__g p:not(.nk-etikett){margin:0;font:400 17px/1.5 var(--text);color:#000;max-width:24em}
+.nk-sek{background:#fdfcf3;padding:120px 0 130px}
+.nk-topp{display:grid;grid-template-columns:3fr 7fr;gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid #dcd8c3;margin-bottom:24px}
+.nk-topp h2{font:400 clamp(32px,3.4vw,52px)/1.1 var(--rubrik)!important;letter-spacing:-.01em!important;margin:0!important;color:#000;max-width:17em;text-wrap:balance}
+.nk-topp .nk-etikett{padding-top:12px}
+.nk-ingress{margin:18px 0 0!important;font:400 19px/1.5 var(--text)!important;color:#3f4138!important;max-width:34em}
+.nk-bilder{display:grid;grid-template-columns:3fr 7fr;gap:24px;align-items:start}
+.nk-bilder figure{margin:0}
+.nk-bilder img{display:block;width:100%;object-fit:cover;border-radius:4px}
+.nk-bilder__hog img{aspect-ratio:4/5}
+.nk-bilder__bred img{aspect-ratio:16/7}
+.nk-spalter{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px}
+.nk-spalter p{margin:0;font:400 16px/1.6 var(--text);color:#3f4138}
+.nk-spalter a{color:#000;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;white-space:nowrap}
+@media(max-width:900px){
+ .nk-rad__g{grid-template-columns:1fr}
+ .nk-rad__g>div,.nk-rad__g>div+div{padding:24px 0;border-left:0;border-top:1px solid #dcd8c3}
+ .nk-rad__g>div:first-child{border-top:0}
+ .nk-sek{padding:72px 0 80px}
+ .nk-topp,.nk-bilder,.nk-spalter{grid-template-columns:1fr}
+ .nk-topp{gap:8px}.nk-topp .nk-etikett{padding-top:0}
+ .nk-bilder__hog img{aspect-ratio:4/3}
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -892,6 +923,15 @@ html body .hero h1,html body .kol__topp h2,html body main h2{font-weight:400!imp
     </div>
   </section>
 
+  <!-- tre korta löften i en rad med tunna linjer, direkt under toppbilden -->
+  <section class="nk-rad" aria-label="Så arbetar vi">
+    <div class="nk-inre nk-rad__g">
+      <div><p class="nk-etikett">Så arbetar vi</p><p>En kontakt hela vägen, från första samtalet till inflyttning.</p></div>
+      <div><p class="nk-etikett">Det här gör vi</p><p>Ritning, tillverkning i vår egen fabrik, leverans och montering på din tomt.</p></div>
+      <div><p class="nk-etikett">Det kan du räkna med</p><p>Tydliga priser och en offert post för post, innan du bestämmer dig.</p></div>
+    </div>
+  </section>
+
   <section class="kol" id="hus">
     <div class="inre">
       <div class="kol__topp">
@@ -918,18 +958,21 @@ html body .hero h1,html body .kol__topp h2,html body main h2{font-weight:400!imp
     </div>
   </section>
 
-  <section class="vision">
-    <div class="inre">
-      <figure>
-        <img src="images/inne/yasmine-kok-1600.webp?v=6" alt="Kök, loft och trappa i Yasmine, 30 m², i kvällssol, illustration" width="1600" height="1067" loading="lazy" srcset="images/inne/yasmine-kok-900.webp?v=6 900w, images/inne/yasmine-kok-1600.webp?v=6 1600w" sizes="(max-width:560px) 100vw, 40vw">
-        
-      </figure>
-      <div>
-        <h2 class="h2" style="text-wrap:balance">Där drömmar får tak över&nbsp;huvudet.</h2>
-        <p class="ingress">Vi gör det enklare att gå från idé till eget hus, hela vägen tills det står klart på din tomt.</p>
-        <p>Husen är ritade för nordiska förhållanden och för hur människor faktiskt lever. Planlösningarna är genomtänkta, och du kan anpassa dem efter din familj, din tomt och din vardag.</p>
-        <p>Vi är mer än en husleverantör. Du får tydliga priser, vet vad som ingår och har personlig rådgivning från första samtalet till inflyttning.</p>
-        <a class="lank" href="hus/sidor/om-oss.html">Läs mer om oss</a>
+  <section class="nk-sek">
+    <div class="nk-inre">
+      <div class="nk-topp">
+        <p class="nk-etikett">Varför Legohus</p>
+        <div><h2>Där drömmar får tak över&nbsp;huvudet.</h2><p class="nk-ingress">Vi gör det enklare att gå från idé till eget hus, hela vägen tills det står klart på din tomt.</p></div>
+      </div>
+      <div class="nk-bilder">
+        <figure class="nk-bilder__hog"><img src="images/detalj/lilly-kvall-1248.webp" srcset="images/detalj/lilly-kvall-800.webp 800w, images/detalj/lilly-kvall-1248.webp 1248w" sizes="(max-width:900px) 100vw, 30vw" alt="Lilly en kväll, illustration" width="1248" height="832" loading="lazy"></figure>
+        <div class="nk-bilder__hoger">
+          <figure class="nk-bilder__bred"><img src="images/inne/yasmine-kok-1600.webp?v=6" srcset="images/inne/yasmine-kok-900.webp?v=6 900w, images/inne/yasmine-kok-1600.webp?v=6 1600w" sizes="(max-width:900px) 100vw, 62vw" alt="Kök, loft och trappa i Yasmine, illustration" width="1600" height="1067" loading="lazy"></figure>
+          <div class="nk-spalter">
+            <p>Husen är ritade för nordiska förhållanden och för hur människor faktiskt lever. Planlösningarna är genomtänkta, och du kan anpassa dem efter din familj, din tomt och din vardag.</p>
+            <p>Vi är mer än en husleverantör. Du får tydliga priser, vet vad som ingår och har personlig rådgivning från första samtalet till inflyttning. <a href="hus/sidor/om-oss.html">Läs mer om oss</a></p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
