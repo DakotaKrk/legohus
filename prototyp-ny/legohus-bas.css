@@ -1,0 +1,138 @@
+/* Legohus grund för undersidorna (2026-12-18).
+   Samma typsnitt, färger, knappar, bildhörn och formulär som startsidan.
+   Bara utseende: inga id, fältnamn, data-attribut eller skript ändras.
+   Laddas efter undersida.css på alla undersidor utom Rita ditt hus. */
+
+/* ---------- Grundvärden ---------- */
+.u[data-sajt=hus]{
+  --lh-papper:#fdfcf3;--lh-ton:#f4f1e3;--lh-svart:#000;--lh-gra:#3f4138;--lh-dov:#7a7a6c;
+  --lh-linje:#dcd8c3;--lh-mossa:#404a3a;--lh-mossa-mork:#2f372a;
+  --lh-rub:"Sorts Mill Goudy",Georgia,serif;--lh-text:"Figtree",system-ui,sans-serif;
+  --u-pf:var(--lh-text);--u-h1f:var(--lh-rub);--u-h2f:var(--lh-rub);
+  --u-h1v:400;--u-h2v:400;--u-h1l:-.01em;--u-h2l:0;--u-h1t:none;--u-h2t:none;
+  --u-kr:4px;--u-br:4px;--a-r:4px;--a-r2:4px;--u-ks:16px;--u-kh:50px;--u-kv:600;--u-kt:none;--u-kl:0;
+  --u-ksk:none;--u-kkant:var(--lh-linje);
+  --a-rubv:400;
+  background:var(--lh-papper)!important;color:var(--lh-svart);font-family:var(--lh-text)
+}
+.u[data-sajt=hus] :is(p,li,td,th,dd,dt,label,input,select,textarea,button,summary,figcaption,small){font-family:var(--lh-text)}
+
+/* ---------- Rubriker: Goudy, normal vikt, som på startsidan ---------- */
+.u[data-sajt=hus] :is(h1,h2,h3,h4){font-family:var(--lh-rub)!important;font-weight:400!important;letter-spacing:0;text-transform:none!important;color:var(--lh-svart)}
+.u[data-sajt=hus] h1{letter-spacing:-.01em}
+
+/* Små överrubriker: inte versaler, lugn mossgrön text (som gruppnamnen i Frågor och svar på startsidan) */
+.u[data-sajt=hus] .u-etikett{text-transform:none!important;letter-spacing:0!important;font:600 15px/1.3 var(--lh-text)!important;color:var(--lh-mossa)!important;background:none!important;border:0!important;padding:0!important;border-radius:0!important}
+
+/* ---------- Avsnitt: papper och ljus ton varannan gång ---------- */
+.u[data-sajt=hus] :is(.u-sek--ton,.pf-sek--ton,.u-form){background:var(--lh-ton)!important}
+
+/* ---------- Bilder och rutor: 4 px hörn, inga skuggor ---------- */
+.u[data-sajt=hus] main img,.u[data-sajt=hus] img{border-radius:4px}
+.u[data-sajt=hus] :is(.u-topp--bred .u-topp__bild,.hv-hjalte) img{border-radius:0}
+.u[data-sajt=hus] :is(.u-topp__bild,.u-plan figure,.u-form__foto,.u-form__ruta,.u-kontakt__kort,.u-paket article,.rg-kort,.sg-steg,.u-guider a,.u-guider>*){border-radius:4px!important;box-shadow:none!important}
+
+/* Huskort som på startsidan: ingen ram, bilden och texten direkt på papperet */
+.u[data-sajt=hus] .u-kort>a{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important}
+.u[data-sajt=hus] .u-kort>a>div{padding:14px 0 0!important}
+.u[data-sajt=hus] .u-kort img{border-radius:4px}
+.u[data-sajt=hus] .u-kort h3{font-size:22px!important}
+
+/* ---------- Knappar: mossgröna, 4 px hörn, Figtree ---------- */
+.u[data-sajt=hus] :is(.u-knapp,.hv-knapp,.hvf-knapp,.off-knapp,.iv-knapp,.knapp-fylld,.knapp-pill,.u-form__falt button[type=submit]){
+  border-radius:4px!important;background:var(--lh-mossa)!important;border:1px solid var(--lh-mossa)!important;color:#fff!important;
+  font:600 16px/1.2 var(--lh-text)!important;letter-spacing:0!important;text-transform:none!important;box-shadow:none!important;
+  min-height:50px;padding-left:26px!important;padding-right:26px!important;transition:background .15s,border-color .15s
+}
+.u[data-sajt=hus] :is(.u-knapp,.hv-knapp,.hvf-knapp,.off-knapp,.iv-knapp,.knapp-fylld,.knapp-pill,.u-form__falt button[type=submit]):hover{background:var(--lh-mossa-mork)!important;border-color:var(--lh-mossa-mork)!important;filter:none!important}
+/* Andra knappen: tunn ram, samma form */
+.u[data-sajt=hus] :is(.u-knapp--ram,.hv-knapp--ram,.off-knapp--ljus,.off-knapp--text){background:transparent!important;color:var(--lh-svart)!important;border:1px solid var(--lh-svart)!important}
+.u[data-sajt=hus] :is(.u-knapp--ram,.hv-knapp--ram,.off-knapp--ljus,.off-knapp--text):hover{background:var(--lh-ton)!important;border-color:var(--lh-svart)!important}
+.u[data-sajt=hus] :is(.u-knapp,.hv-knapp,.hvf-knapp,.off-knapp,.iv-knapp):focus-visible{outline:2px solid var(--lh-svart)!important;outline-offset:2px}
+
+/* ---------- Formulär: som intresseanmälan på startsidan ---------- */
+.u[data-sajt=hus] .u-form__falt{background:transparent!important;padding:0!important;border-radius:0!important;box-shadow:none!important;gap:22px 20px!important}
+.u[data-sajt=hus] :is(.u-form__falt,.off-form,.kf__form) label{font:600 14px/1.3 var(--lh-text)!important;color:var(--lh-svart)!important}
+.u[data-sajt=hus] :is(.u-form__falt,.off-form) small{font-weight:400;color:var(--lh-dov);opacity:1}
+.u[data-sajt=hus] :is(.u-form__falt,.off-form,.off-falt,.tk-fragor) :is(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select){
+  box-sizing:border-box;font:400 16px/1.4 var(--lh-text)!important;color:var(--lh-svart)!important;background-color:#fff!important;
+  border:1px solid var(--lh-linje)!important;border-radius:4px!important;padding:13px 14px;box-shadow:none!important;outline:none
+}
+.u[data-sajt=hus] :is(.u-form__falt,.off-form,.off-falt) textarea{min-height:120px}
+.u[data-sajt=hus] :is(.u-form__falt,.off-form,.off-falt,.tk-fragor) :is(input,textarea,select)::placeholder{color:var(--lh-dov)}
+.u[data-sajt=hus] :is(.u-form__falt,.off-form,.off-falt,.tk-fragor) :is(input,textarea,select):focus{border-color:var(--lh-mossa)!important}
+.u[data-sajt=hus] :is(.u-form__falt,.off-form,.off-falt,.tk-fragor) :is(input,textarea,select):focus-visible{outline:2px solid var(--lh-mossa)!important;outline-offset:1px}
+.u[data-sajt=hus] :is(input[type=checkbox],input[type=radio]){accent-color:var(--lh-mossa)}
+.u[data-sajt=hus] .u-form__falt button[type=submit],.u[data-sajt=hus] .u-form__falt .u-knapp{justify-self:start;width:auto;padding:17px 28px!important}
+/* Offertformuläret: platt, utan skuggad ruta */
+.u[data-sajt=hus] .of :is(.off-form,.off-sam,.off-kort){box-shadow:none!important;border-radius:4px!important}
+
+/* ---------- Frågor och svar: linjer och plustecken, som på startsidan ---------- */
+.u[data-sajt=hus] :is(.u-fragor details,.hvf-fraga){background:transparent!important;border:0!important;border-bottom:1px solid var(--lh-linje)!important;border-radius:0!important;box-shadow:none!important;margin:0!important}
+.u[data-sajt=hus] :is(.u-fragor,.hvk2-faq,.hvf-grupp) summary{font:400 19px/1.35 var(--lh-rub)!important;color:var(--lh-svart)!important;padding-left:0!important}
+.u[data-sajt=hus] :is(.u-fragor details,.hvf-fraga) :is(p,li){font-size:16px;color:var(--lh-gra)}
+
+/* ---------- Länkar i text ---------- */
+.u[data-sajt=hus] :is(p,li) a:not([class]){color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* ---------- Ahmed-chatten i samma färger som på startsidan (ahmed.js är orörd) ---------- */
+.ah-knapp{background:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.28)!important}
+.ah-knapp:focus-visible,.ah-panel :focus-visible{outline:2px solid #404a3a!important}
+.ah-ava{background:#404a3a!important}
+.ah-panel{background:#fdfcf3!important;color:#000!important}
+.ah-topp{background:#f4f1e3!important;border-bottom:1px solid #dcd8c3!important}
+.ah-under{color:#3f4138!important}
+.ah-msg a{color:#404a3a!important}
+.ah-till{background:#000!important}
+.ah-chip{border:1px solid #dcd8c3!important;color:#000!important}
+.ah-chip:hover{background:#f4f1e3!important}
+.ah-form{border-top:1px solid #dcd8c3!important;background:#fdfcf3!important}
+.ah-form input{border:1px solid #dcd8c3!important;color:#000!important}
+.ah-skicka{background:#404a3a!important}
+
+/* ---------- Kontakt och företagssidor (hv-delarna) ---------- */
+.u[data-sajt=hus] .hv{--hv-navy:#404a3a;--hv-bla:#404a3a;--hv-gra:#f4f1e3;--hv-kant:#dcd8c3}
+.u[data-sajt=hus] .hv [class*="kort"],.u[data-sajt=hus] .hv [class*="ruta"]{box-shadow:none!important}
+
+
+/* ---------- Sidfoten: samma gröna sidfot som på startsidan (kopierad från hus/index.html) ---------- */
+.fa{background:#404a3a;color:#fdfcf3;font:400 16px/1.5 var(--text)}
+.fa a{color:inherit;text-decoration:none}
+.fa .u-dold{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.fa__inre{max-width:1280px;margin:0 auto;padding:120px 6vw 36px}
+.fa__topp{display:grid;grid-template-columns:7fr 5fr;gap:96px;align-items:end;padding-bottom:96px;border-bottom:1px solid rgba(253,252,243,.18)}
+.fa__topp h2{font:400 clamp(42px,3.2vw + 14px,64px)/1.05 var(--rubrik);letter-spacing:-.01em;margin:0;color:#fdfcf3;max-width:11em;text-wrap:balance}
+.fa__brev p{margin:0 0 22px;font-size:17px;color:rgba(253,252,243,.75)}
+.fa__brev p a,.fa__ul{text-decoration:underline!important;text-underline-offset:4px;text-decoration-thickness:1px}
+.fa .fa__form{display:flex;align-items:center;gap:16px;border-bottom:1px solid rgba(253,252,243,.55);padding-bottom:6px;margin:0}
+.fa .fa__form input{flex:1;min-width:0;background:transparent;border:0;border-radius:0;padding:10px 0;font:400 18px/1.4 var(--text);color:#fdfcf3;outline:none;box-shadow:none}
+.fa .fa__form input::placeholder{color:rgba(253,252,243,.55)}
+.fa .fa__form:focus-within{border-bottom-color:#fdfcf3}
+.fa .fa__form button{background:none;border:0;padding:10px 0;font:500 16px/1 var(--text);color:#fdfcf3;cursor:pointer;height:auto}
+.fa .fa__form button:hover{text-decoration:underline;text-underline-offset:4px}
+.fa .fa__form button:focus-visible,.fa a:focus-visible{outline:2px solid #fdfcf3;outline-offset:3px}
+.fa__val{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+.fa__val .fa__knapp{display:inline-block;padding:14px 24px;border-radius:4px;background:#fdfcf3;color:#000;font:500 15px/1.2 var(--text);transition:background .15s}
+.fa__val .fa__knapp:hover{background:#fff}
+.fa__val .fa__lank{font:400 15px/1.2 var(--text);color:#fdfcf3;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.fa__val .fa__lank:hover{text-decoration-thickness:2px}
+.fa__mitt{display:grid;grid-template-columns:4fr 2fr 2fr 2fr;gap:40px;padding:64px 0 90px}
+.fa__kontakt img{height:26px;width:auto;filter:brightness(0) invert(1);margin:0}
+.fa__kontakt p{margin:22px 0 0;line-height:1.8;color:rgba(253,252,243,.78)}
+.fa__kol h3{font:400 22px/1.2 var(--rubrik);margin:0 0 18px;color:#fdfcf3}
+.fa__kol a{display:block;margin:0 0 10px;color:rgba(253,252,243,.78)}
+.fa__kol a:hover,.fa__kontakt a:hover{color:#fdfcf3}
+.fa__botten{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:rgba(253,252,243,.6)}
+@media(max-width:900px){.fa__inre{padding:80px 22px 32px}.fa__topp{grid-template-columns:1fr;gap:40px;padding-bottom:64px}.fa__topp h2{font-size:46px}.fa__mitt{grid-template-columns:1fr 1fr;gap:40px 24px;padding:48px 0 64px}.fa__kontakt{grid-column:1/-1}}
+
+/* Överrubriker på mörka (mossgröna) rutor ska synas */
+.u[data-sajt=hus] :is(.rg-svar,.tk-svar,.off-pris,.kalkyl__svar,.u-siffror div,.rg-tva div) .u-etikett,
+.u[data-sajt=hus] :is(.rg-svar,.tk-svar,.off-pris,.kalkyl__svar) :is(p,span,small){color:rgba(253,252,243,.8)!important}
+
+
+/* ---------- Menyraden: följer med som förut, med suddig genomskinlig bakgrund (frostat glas) ---------- */
+.huvud{-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);transition:background-color .3s ease,box-shadow .3s ease}
+.huvud:not(.fast){background:rgba(253,252,243,.55)!important}
+.huvud.fast{background:rgba(253,252,243,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
+/* Över en toppbild (kontakt m.fl.): mörk, lätt ton så att vita ikoner syns */
+body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast){background:rgba(20,22,18,.16)!important;box-shadow:0 1px 0 rgba(255,255,255,.12)!important}

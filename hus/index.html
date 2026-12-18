@@ -792,6 +792,11 @@ html body .hero h1,html body .kol__topp h2,html body main h2{font-weight:400!imp
 .fa__botten{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:rgba(253,252,243,.6)}
 @media(max-width:900px){.fa__inre{padding:80px 22px 32px}.fa__topp{grid-template-columns:1fr;gap:40px;padding-bottom:64px}.fa__topp h2{font-size:46px}.fa__mitt{grid-template-columns:1fr 1fr;gap:40px 24px;padding:48px 0 64px}.fa__kontakt{grid-column:1/-1}}
 </style>
+<style>/* Menyraden (2026-12-18): följer med som förut, med suddig genomskinlig bakgrund. Över filmen/bilden en lätt mörk ton, efter skroll ljust frostat glas */
+.huvud{-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);transition:background-color .3s ease,box-shadow .3s ease}
+.huvud:not(.fast){background:rgba(20,22,18,.16)!important;box-shadow:0 1px 0 rgba(255,255,255,.12)!important}
+.huvud.fast{background:rgba(253,252,243,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">

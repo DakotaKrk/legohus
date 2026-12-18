@@ -1,0 +1,56 @@
+/* Legohus: bort med mallspår i AI-stil på undersidorna (förslag 2026-12-18).
+   Bara utseende. Texten finns kvar i koden för sökmotorer och skärmläsare där det går.
+   Laddas sist, efter legohus-bas.css. Tas bort med en rad om den inte ska vara kvar. */
+
+/* 1. Stegnummer 01, 02, 03 i rutor och listor: borta */
+.u[data-sajt=hus] :is(li,div)>span:first-child:has(+ h3),
+.u[data-sajt=hus] .hv-trappa__nr,
+.u[data-sajt=hus] .sg-nr,
+.u[data-sajt=hus] .tk-fragor legend>span:first-child,
+.u[data-sajt=hus] .of :is(.off-steg,.off-sen) :is(b,span):first-child:has(+ :is(h3,strong,p)){display:none!important}
+.u[data-sajt=hus] figcaption>b:first-child{display:none}
+.u[data-sajt=hus] :is(.pf-steg,.hv-steg,ol) li{padding-left:0}
+.u[data-sajt=hus] :is(.pf-steg,.hv-steg) li::before{content:none!important}
+
+/* 2. Bockar framför punkter: borta. Listan blir lugna rader med en tunn linje emellan */
+.u[data-sajt=hus] :is(.u-tillit,.pf-lista) li{padding-left:0!important}
+.u[data-sajt=hus] :is(.u-tillit,.pf-lista) li::before{content:none!important}
+.u[data-sajt=hus] .pf-lista{gap:0!important}
+.u[data-sajt=hus] .pf-lista li{padding:9px 0!important;border-bottom:1px solid var(--lh-linje)}
+.u[data-sajt=hus] .pf-lista li:first-child{border-top:1px solid var(--lh-linje)}
+/* Löftesraden (Byggt under tak i Sverige ...) blir vanlig text i en rad */
+.u[data-sajt=hus] .u-tillit{gap:4px 20px!important}
+.u[data-sajt=hus] .u-tillit li{color:var(--lh-gra);font-size:15px!important}
+/* Ikoner framför punkter i husfakta, prisstegen och offertens lista */
+.u[data-sajt=hus] :is(.hv-fakta,.hv-trappa,.off-ingar) li>svg{display:none!important}
+.u[data-sajt=hus] :is(.hv-fakta,.off-ingar) li{padding-left:0!important;gap:0!important}
+.u[data-sajt=hus] .hv-trappa li{grid-template-columns:1fr!important}
+/* Listor utan klass i brödtext (t.ex. För proffs) */
+.u[data-sajt=hus] .u-prosa ul li::before,.u[data-sajt=hus] section ul:not([class]) li::before{content:none!important}
+.u[data-sajt=hus] section ul:not([class]) li{padding-left:0!important}
+
+/* 3. Piller och brickor: bort med runda etiketter */
+.u[data-sajt=hus] :is(.hvk2-bricka,.hv-chip){display:none!important}
+.u[data-sajt=hus] .sg-vem{background:none!important;border:0!important;border-radius:0!important;padding:0!important;text-transform:none!important;letter-spacing:0!important;font:600 14px/1.3 var(--lh-text)!important;color:var(--lh-mossa)!important}
+.u[data-sajt=hus] .tk-fragor em,.u[data-sajt=hus] [class*="kollen"] em{text-transform:none!important;letter-spacing:0!important;border-radius:4px!important}
+/* Bildtexter ovanpå bilderna: ingen vit pillerform, texten under bilden i stället */
+.u[data-sajt=hus] :is(.hv-galleri,.hv-inne__bild,.iv-spel) figcaption,
+.u[data-sajt=hus] .hv-inne__bild figcaption{position:static!important;background:none!important;border-radius:0!important;padding:8px 0 0!important;font:400 14px/1.4 var(--lh-text)!important;color:var(--lh-gra)!important}
+.u[data-sajt=hus] .hv-inne__bild{display:flex;flex-direction:column}
+.u[data-sajt=hus] .hv-inne__bild img{flex:1;min-height:0}
+/* Små mått-piller (40 kvm, 10 × 4 m) blir vanlig text */
+.u[data-sajt=hus] .off-sam span[class*="tagg"],.u[data-sajt=hus] .off-sam__fakta span{background:none!important;border:0!important;padding:0!important;border-radius:0!important}
+/* Runda bubblor i Om oss (Tillverkning under tak ...) */
+.u[data-sajt=hus] .ao-steg li,.u[data-sajt=hus] [class*="ao-"] li{background:none!important;border-radius:0!important;padding-left:0!important}
+
+/* 4. Versaler och spärrad text: vanlig text i stället */
+.u[data-sajt=hus] :is(th,legend,em,figcaption,caption,a,span,[class*="etikett"],[class*="tag"],[class*="typ"]){text-transform:none!important;letter-spacing:0!important}
+
+/* 5. Överrubriker direkt ovanför en rubrik (Guide · Regler, Regeländringen ...): borta, rubriken räcker */
+.u[data-sajt=hus] .u-etikett:has(+ :is(h1,h2)){display:none!important}
+
+/* 6. Kursiva ord mitt i rubriker (Vad ska ditt hus bli?): rak text */
+.u[data-sajt=hus] :is(h1,h2,h3) :is(em,i){font-style:normal!important}
+
+/* 7. Sifferrader i mallstil (7 steg, 2 steg ... / 5 husmodeller, 1 kontakt ...): borta. Riktiga mått som 30 kvm och 4,5 m står kvar */
+.u[data-sajt=hus]:has(.ao-panel) .ao-siffror,.u[data-sajt=hus]:has(.sg-nr) .ao-siffror{display:none!important}
