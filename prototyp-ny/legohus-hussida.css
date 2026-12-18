@@ -1,0 +1,173 @@
+/* Legohus hussida (2026-12-18): delad stil för Isabelle, Yasmine, Linnéa, Lilly och Victoria */
+/* Götenehus-inspirerat (2026-12-18): stor toppbild, undertitel, passar-listor, fler hus */
+main.ht .ht-topp{height:min(88vh,980px);min-height:420px}
+main.ht .ht-topp img{object-position:50% 60%}
+@media (max-width:760px){main.ht .ht-topp{height:66vh;min-height:340px}}
+main.ht h1 .ht-undertitel{display:block;font:400 clamp(18px,1.6vw,22px)/1.3 var(--lh-text,var(--text));color:var(--lh-dov,#3f4138);margin-top:14px;letter-spacing:0}
+.ht-passar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.ht-passar h2{margin:0 0 20px}
+.ht-rader{list-style:none;margin:0;padding:0;border-top:1px solid #dcd8c3}
+.ht-rader li{padding:14px 0;border-bottom:1px solid #dcd8c3;font-size:17px;line-height:1.5}
+.ht-rader li::before{content:none!important}
+.ht-fler{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:28px}
+.ht-fler__kort{display:block;color:inherit;text-decoration:none}
+.ht-fler__kort img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:4px;display:block;margin-bottom:12px}
+.ht-fler__namn{display:block;font:400 22px/1.2 var(--rubrik)}
+.ht-fler__typ{display:block;font-size:15px;color:#7a7a6c;margin-top:4px}
+.ht-fler__kort:hover .ht-fler__namn{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:900px){.ht-passar{grid-template-columns:1fr}.ht-fler{grid-template-columns:1fr 1fr}}
+/* Götenehus-inspirerad hussida v2 (2026-12-18) */
+main.ht .ht-hero{padding:0;background:var(--lh-papper,#fdfcf3)}
+.ht-hero__ram{position:relative;height:min(88vh,980px);min-height:420px;border-radius:0;overflow:hidden;background:#d9d6c8}
+.ht-hero__bild{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .5s ease}
+.ht-hero__bild.is-aktiv{opacity:1}
+main.ht .ht-hero__ram .ht-hero__bild img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;aspect-ratio:auto!important;object-fit:cover;display:block;border-radius:0!important}
+.ht-hero__pil{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(253,252,243,.9);color:#000;display:grid;place-items:center;cursor:pointer}
+.ht-hero__pil:hover{background:#fdfcf3}
+.ht-hero__pil:focus-visible{outline:2px solid #000;outline-offset:2px}
+.ht-hero__pil--bak{left:20px}.ht-hero__pil--fram{right:20px}
+.ht-hero__rad{display:flex;justify-content:space-between;margin:10px 0 0;padding:0 clamp(16px,3vw,40px);font-size:13px;color:#7a7a6c}
+@media (prefers-reduced-motion:reduce){.ht-hero__bild{transition:none}}
+.ht-intro2{padding:clamp(40px,5vw,72px) 0 clamp(48px,6vw,88px);background:var(--lh-papper,#fdfcf3)}
+.ht-intro2__g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.ht-intro2 h1{font:400 clamp(64px,9vw,128px)/.95 var(--rubrik);margin:18px 0 0;letter-spacing:-.01em}
+.ht-intro2 h1 .ht-undertitel{display:block;font:400 clamp(24px,2.4vw,34px)/1.2 var(--rubrik);color:#000;margin-top:10px}
+.ht-intro2 .ht-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+main.ht a.ht-knapp.ht-knapp--ram{background:transparent!important;color:#000!important;box-shadow:inset 0 0 0 1px #000;border-color:#000!important}
+main.ht a.ht-knapp.ht-knapp--ram:hover{background:#000!important;color:#fdfcf3!important}
+.ht-intro2__text{padding-top:44px;max-width:62ch}
+.ht-intro2__text p{font-size:17px;line-height:1.65;margin:0 0 16px;color:#3f4138}
+main.ht .ht-faktarad{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin:clamp(48px,6vw,80px) 0 0;padding-top:24px;border-top:1px solid #dcd8c3}
+.ht-faktarad dt{font-size:13px;color:#7a7a6c;margin:0 0 6px}
+.ht-faktarad dd{margin:0;font:400 clamp(20px,1.8vw,26px)/1.2 var(--rubrik);color:#000}
+.ht-plan2__topp{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.ht-plan2__topp h2{margin:0}
+.ht-flikar{display:inline-flex;border:1px solid #000;border-radius:4px;overflow:hidden}
+.ht-flikar button{font:500 15px/1 var(--text);padding:12px 20px;background:transparent;border:0;cursor:pointer;color:#000}
+.ht-flikar button[aria-selected="true"]{background:#000;color:#fdfcf3}
+.ht-flikar button:focus-visible{outline:2px solid #404a3a;outline-offset:-4px}
+.ht-plan2__yta{margin-top:28px;background:#fff;border-radius:4px;padding:clamp(20px,4vw,64px)}
+.ht-plan2__yta figure{margin:0}
+.ht-plan2__yta img{width:100%;height:auto;display:block;border-radius:0!important}
+.ht-rumsrad{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin:28px 0 0;padding-top:20px;border-top:1px solid #dcd8c3}
+.ht-rumsrad dt{font-size:13px;color:#7a7a6c;margin:0 0 4px}
+.ht-rumsrad dd{margin:0;font:400 22px/1.2 var(--rubrik)}
+.ht-plan2__fot{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-top:28px;flex-wrap:wrap}
+.ht-plan2__fot p{margin:0;max-width:62ch;color:#3f4138;font-size:16px;line-height:1.6}
+.ht-passar2{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,6vw,96px)}
+.ht-passar2 h2{margin:0}
+.ht-passar2__listor{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.ht-passar2 h3{font:400 22px/1.25 var(--rubrik);margin:0 0 14px}
+.ht-fler2{display:grid;grid-auto-flow:column;grid-auto-columns:min(44vw,640px);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px max(16px,calc((100vw - 1240px)/2)) 8px;scroll-padding:0 max(16px,calc((100vw - 1240px)/2))}
+.ht-fler2 .ht-fler__kort{scroll-snap-align:start}
+.ht-fler2 .ht-fler__kort img{aspect-ratio:3/2}
+.ht-fler2:focus-visible{outline:2px solid #000}
+.ht-guider{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
+.ht-guide{display:flex;flex-direction:column;color:inherit;text-decoration:none;background:#f4f1e3;border-radius:4px;overflow:hidden}
+.ht-guide img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:0!important}
+.ht-guide__text{display:flex;flex-direction:column;gap:8px;padding:24px;flex:1}
+.ht-guide__rubrik{font:400 24px/1.2 var(--rubrik)}
+.ht-guide__ingress{font-size:16px;line-height:1.55;color:#3f4138}
+.ht-guide__las{margin-top:auto;padding-top:16px;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.ht-guide:hover .ht-guide__rubrik{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:900px){.ht-intro2__g,.ht-passar2,.ht-passar2__listor,.ht-guider{grid-template-columns:1fr}.ht-intro2__text{padding-top:0}main.ht .ht-faktarad{grid-template-columns:repeat(2,1fr)}main.ht .ht-rumsrad{grid-template-columns:repeat(2,1fr)}.ht-fler2{grid-auto-columns:82vw}.ht-hero__ram{height:66vh;min-height:340px}.ht-hero__pil{width:40px;height:40px}.ht-hero__pil--bak{left:10px}.ht-hero__pil--fram{right:10px}}
+/* Ny hussida, prototyp (2026-12-18). Gäller bara .ht. Huset först, ett ritningshuvud med fakta, tydlig väg till offert. */
+.ht{--ht-max:1240px;--ht-pad:clamp(20px,5vw,64px)}
+.ht-inre{max-width:var(--ht-max);margin:0 auto;padding:0 var(--ht-pad);box-sizing:content-box}
+.ht-smal{max-width:780px}
+.ht-sek{padding:clamp(72px,9vw,120px) 0;background:var(--lh-papper)}
+.ht-sek--ton{background:var(--lh-ton)}
+.ht h2{font-size:clamp(30px,3vw,42px);line-height:1.12;margin:0 0 16px}
+.ht h3{font-size:22px;line-height:1.25;margin:0 0 10px}
+.ht p{font-size:17px;line-height:1.6;color:var(--lh-gra)}
+.ht-mitt{text-align:center;margin-bottom:28px!important}
+/* Toppbild */
+.ht-topp{margin:0;position:relative;height:min(78vh,820px);min-height:380px;background:#d9d6c8}
+.ht-topp img{width:100%;height:100%;object-fit:cover;display:block;border-radius:0!important}
+.ht-topp figcaption{position:absolute;right:16px;bottom:12px;font-size:12px;color:rgba(255,255,255,.85)}
+/* Intro med ritningshuvud */
+.ht-intro{padding:clamp(40px,5vw,72px) 0 clamp(64px,8vw,104px);background:var(--lh-papper)}
+.ht-intro__g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.ht-smula{font-size:14px;color:var(--lh-dov);margin-bottom:clamp(24px,3vw,40px)}
+.ht-smula a{color:inherit;text-decoration:none}
+.ht-smula a:hover{text-decoration:underline}
+.ht h1{font-size:clamp(64px,9vw,128px)!important;line-height:.92!important;letter-spacing:-.02em!important;margin:0 0 24px!important}
+.ht-ingress{font-size:clamp(19px,1.5vw,22px)!important;line-height:1.5!important;color:var(--lh-svart)!important;max-width:30em;margin:0 0 32px}
+.ht-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.ht-knapp{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:4px;background:var(--lh-mossa);color:#fff!important;font:600 16px/1 var(--lh-text);text-decoration:none;border:0;cursor:pointer;transition:background .15s}
+.ht-knapp:hover{background:var(--lh-mossa-mork)}
+.ht-knapp:focus-visible,.ht-lank:focus-visible{outline:2px solid var(--lh-svart);outline-offset:3px}
+.ht-lank{font:500 16px/1.3 var(--lh-text);color:var(--lh-svart)!important;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.ht-lank:hover{text-decoration-thickness:2px}
+/* Ritningshuvudet: som textfältet i hörnet på en arkitektritning */
+.ht-blad{display:grid;grid-template-columns:1fr 1fr;margin:0;border:1px solid var(--lh-svart)}
+.ht-blad>div{padding:14px 18px;border-bottom:1px solid var(--lh-svart)}
+.ht-blad>div:nth-child(2n+0):not(.ht-blad__hel){border-right:1px solid var(--lh-svart)}
+.ht-blad>div:last-child{border-bottom:0}
+.ht-blad__hel{grid-column:1/-1}
+.ht-blad dt{font:500 13px/1.2 var(--lh-text);color:var(--lh-dov);margin:0 0 6px}
+.ht-blad dd{margin:0;font:400 22px/1.2 var(--lh-rub);color:var(--lh-svart)}
+.ht-blad__pris{background:var(--lh-ton)}
+.ht-blad__pris dd{font-size:30px}
+.ht-blad__pris small{display:block;font:400 14px/1.4 var(--lh-text);color:var(--lh-gra);margin-top:6px}
+/* Rubrikrad: rubrik till vänster, text till höger */
+.ht-rubrad{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:start;margin-bottom:clamp(32px,4vw,56px)}
+.ht-rubrad h2{margin:0}
+.ht-rubrad p{margin:6px 0 0;max-width:36em}
+/* Bilder */
+.ht-bilder{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ht-bilder figure{margin:0}
+.ht-bilder img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:4px}
+.ht-bilder__stor{grid-column:1/-1}
+.ht-bilder__stor img{aspect-ratio:21/9}
+.ht figcaption{font:400 14px/1.4 var(--lh-text);color:var(--lh-gra);margin-top:8px}
+.ht-topp figcaption{margin:0}
+/* Planlösning */
+.ht-plan{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.ht-plan__ritning{display:grid;gap:28px}
+.ht-plan__ritning figure{margin:0;background:#fff;padding:clamp(16px,2vw,28px);border-radius:4px}
+.ht-plan__ritning img{width:100%;height:auto;display:block;border-radius:0!important}
+.ht-ytor{width:100%;border-collapse:collapse;margin:8px 0 24px}
+.ht-ytor th,.ht-ytor td{padding:11px 0;border-bottom:1px solid var(--lh-linje);font-size:16px;text-align:left;font-weight:400;color:var(--lh-svart)}
+.ht-ytor td{text-align:right;font-family:var(--lh-rub);font-size:18px}
+.ht-ytor--mat td{font-family:var(--lh-text);font-size:16px;color:var(--lh-gra)}
+.ht-not{font-size:15px!important;margin:0 0 14px}
+/* Paket */
+.ht-paket{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--lh-svart);margin:0}
+.ht-val{position:relative;display:flex;flex-direction:column;gap:10px;padding:26px 22px 30px;border-right:1px solid var(--lh-linje);cursor:pointer;transition:background .15s}
+.ht-val:nth-of-type(4){border-right:0}
+.ht-val:hover{background:var(--lh-ton)}
+.ht-val:has(input:checked){background:var(--lh-ton);box-shadow:inset 0 3px 0 var(--lh-mossa)}
+.ht-val input{position:absolute;opacity:0;pointer-events:none}
+.ht-val:has(input:focus-visible){outline:2px solid var(--lh-svart);outline-offset:-2px}
+.ht-val__namn{font:400 24px/1.2 var(--lh-rub);color:var(--lh-svart)}
+.ht-val__pris{font:600 18px/1.2 var(--lh-text);color:var(--lh-mossa)}
+.ht-val__for{font:500 16px/1.45 var(--lh-text);color:var(--lh-svart);margin-top:6px}
+.ht-val__ingar{font:400 15px/1.55 var(--lh-text);color:var(--lh-gra)}
+.ht-paket__fot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;padding-top:28px;border-top:1px solid var(--lh-linje)}
+.ht-paket__fot p{margin:0;font-size:15px}
+/* Gången */
+.ht-gang{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);border-top:1px solid var(--lh-svart);padding-top:28px}
+.ht-gang p{margin:0}
+/* Kontakt */
+.ht-kontakt{background:var(--lh-ton)!important}
+.ht-kontakt .u-inre{max-width:var(--ht-max)!important;padding:0 var(--ht-pad)!important;box-sizing:content-box}
+.ht-kontakt .u-form__ram{grid-template-columns:1fr 1.2fr!important;align-items:start}
+@media(max-width:900px){.ht-kontakt .u-form__ram{grid-template-columns:1fr!important}}
+.ht-ahmed{width:88px;height:88px;border-radius:50%!important;object-fit:cover;display:block;margin:0 0 20px}
+/* Mobil */
+@media(max-width:900px){
+ .ht-intro__g,.ht-rubrad,.ht-plan{grid-template-columns:1fr}
+ .ht-topp{height:56vh}
+ .ht-paket{grid-template-columns:1fr}
+ .ht-val{border-right:0;border-bottom:1px solid var(--lh-linje)}
+ .ht-bilder{grid-template-columns:1fr 1fr}
+ .ht-gang{grid-template-columns:1fr}
+ .ht-plan__text{order:-1}
+ .ht-knapp{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){.ht *{transition:none!important}}
+.ht-bilder[data-antal="4"]{grid-template-columns:repeat(3,1fr)}
+.ht-rumsrad{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))!important}
+.ht-plan2__topp:not(:has(.ht-flikar)){display:block}
+.ht-plan2__yta img{max-height:min(72vh,760px);width:auto!important;max-width:100%;margin:0 auto}
