@@ -171,3 +171,4 @@ main.ht .ht-faktarad{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;m
 .ht-rumsrad{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))!important}
 .ht-plan2__topp:not(:has(.ht-flikar)){display:block}
 .ht-plan2__yta img{max-height:min(72vh,760px);width:auto!important;max-width:100%;margin:0 auto}
+@media(min-width:901px){.ht-gang{grid-template-columns:repeat(2,1fr)}}
