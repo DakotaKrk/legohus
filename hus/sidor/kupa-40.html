@@ -619,7 +619,7 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
 <link rel="stylesheet" href="prototyp-ny/legohus-rensa.css?v=1">
 <meta name="robots" content="noindex">
 <style>.prov,.prov-hem{display:none!important}</style>
-<link rel="stylesheet" href="prototyp-ny/legohus-hussida.css?v=1">
+<link rel="stylesheet" href="prototyp-ny/legohus-hussida.css?v=6">
 <link rel="icon" href="images/logo/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="images/logo/legohus-L-favicon.svg"><link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
 </head>
 <body>
@@ -751,15 +751,13 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
 <section class="ht-sek ht-plan2" id="planlosning">
   <div class="ht-inre">
     <div class="ht-plan2__topp">
-      <h2>Planlösning</h2>
-      <div class="ht-flikar" role="tablist" aria-label="Välj våning">
-        <button type="button" role="tab" aria-selected="true" aria-controls="ht-plan-mark" id="ht-flik-mark">Markplan</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="ht-plan-loft" id="ht-flik-loft">Loft</button>
-      </div>
+      <h2>Planlösning och fasader</h2>
+      <div class="ht-ritn-pilar"><button type="button" class="ht-ritn-pil" data-ht-ritn="-1" aria-label="Föregående ritning"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" class="ht-ritn-pil" data-ht-ritn="1" aria-label="Nästa ritning"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
     </div>
-    <div class="ht-plan2__yta">
-      <figure id="ht-plan-mark" role="tabpanel" aria-labelledby="ht-flik-mark"><img width="1527" height="832" src="images/plan/sadel-40.webp" alt="Planritning för Linnéa, markplan" loading="lazy"></figure>
-      <figure id="ht-plan-loft" role="tabpanel" aria-labelledby="ht-flik-loft" hidden><img width="1459" height="699" src="images/plan/sadel-40-loft.webp" alt="Planritning för Linnéa, loft" loading="lazy"></figure>
+    <div class="ht-ritningar" tabindex="0" role="region" aria-label="Ritningar för Linnéa, skrolla i sidled">
+      <figure class="ht-ritning ht-ritning--plan"><img width="1527" height="832" src="images/plan/ritning/sadel-40.webp" alt="Planritning för Linnéa, markplan" loading="lazy"><figcaption>Markplan</figcaption></figure>
+      <figure class="ht-ritning ht-ritning--plan"><img width="1459" height="699" src="images/plan/ritning/sadel-40-loft.webp" alt="Planritning för Linnéa, loft" loading="lazy"><figcaption>Loft</figcaption></figure>
+      <figure class="ht-ritning ht-ritning--fasader"><div class="ht-fasadgrid" style="max-width:934px"><div class="ht-fasadrad"><figure style="flex:1444 1 0"><img style="--ar:1444/607" src="images/fasad/kupa-40-norr.png?v=2" width="1444" height="607" alt="Fasadritning för Linnéa, norr" loading="lazy"><figcaption>Norr</figcaption></figure><figure style="flex:586 1 0"><img style="--ar:586/607" src="images/fasad/kupa-40-ost.png?v=2" width="586" height="607" alt="Fasadritning för Linnéa, öst" loading="lazy"><figcaption>Öst</figcaption></figure></div><div class="ht-fasadrad"><figure style="flex:1444 1 0"><img style="--ar:1444/608" src="images/fasad/kupa-40-soder.png?v=2" width="1444" height="608" alt="Fasadritning för Linnéa, söder" loading="lazy"><figcaption>Söder</figcaption></figure><figure style="flex:586 1 0"><img style="--ar:586/608" src="images/fasad/kupa-40-vast.png?v=2" width="586" height="608" alt="Fasadritning för Linnéa, väst" loading="lazy"><figcaption>Väst</figcaption></figure></div></div><figcaption>Fasader</figcaption></figure>
     </div>
     <dl class="ht-rumsrad">
       <div><dt>Allrum</dt><dd>22,8 kvm</dd></div>
@@ -773,6 +771,7 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
     </div>
   </div>
 </section>
+
 
 <!-- Livet i huset -->
 <section class="ht-sek">
@@ -986,6 +985,6 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
 function byt(e){var a=e.target.closest&&e.target.closest('a[href*="som-hus"]');if(a&&s.getItem('hv-start')==='film')a.setAttribute('href',a.getAttribute('href').replace(/som-hus\.html/,'som-hus-film.html'))}
 addEventListener('click',byt,true);addEventListener('auxclick',byt,true)})()</script>
 <script src="prototyp-ny/undersida.js?v=137" defer></script>
-<script src="prototyp-ny/legohus-hussida.js?v=1"></script>
+<script src="prototyp-ny/legohus-hussida.js?v=3"></script>
 </body>
 </html>

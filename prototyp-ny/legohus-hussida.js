@@ -1,3 +1,6 @@
 /* Bildspel och planflikar på hussidan (bara utseende) */
 (function(){var r=document.querySelector('[data-ht-bildspel]');if(r){var b=r.querySelectorAll('.ht-hero__bild'),n=0,c=document.querySelector('[data-ht-raknare]');function visa(i){b[n].classList.remove('is-aktiv');n=(i+b.length)%b.length;b[n].classList.add('is-aktiv');if(c)c.textContent='Bild '+(n+1)+' av '+b.length}r.querySelector('.ht-hero__pil--bak').addEventListener('click',function(){visa(n-1)});r.querySelector('.ht-hero__pil--fram').addEventListener('click',function(){visa(n+1)})}
 var f=document.querySelectorAll('.ht-flikar [role=tab]');f.forEach(function(t){t.addEventListener('click',function(){f.forEach(function(u){var on=u===t;u.setAttribute('aria-selected',on);document.getElementById(u.getAttribute('aria-controls')).hidden=!on})})})})();
+
+/* Pilar för ritningsraden (planlösning och fasader): en ritning i taget */
+(function(){var rad=document.querySelector('.ht-ritningar');if(!rad)return;document.querySelectorAll('[data-ht-ritn]').forEach(function(b){b.addEventListener('click',function(){var w=rad.clientWidth,n=rad.children.length,i=Math.round(rad.scrollLeft/w)+parseInt(b.getAttribute('data-ht-ritn'),10);i=Math.max(0,Math.min(n-1,i));rad.scrollTo({left:i*w,behavior:'smooth'})})})})();

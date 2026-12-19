@@ -172,3 +172,42 @@ main.ht .ht-faktarad{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;m
 .ht-plan2__topp:not(:has(.ht-flikar)){display:block}
 .ht-plan2__yta img{max-height:min(72vh,760px);width:auto!important;max-width:100%;margin:0 auto}
 @media(min-width:901px){.ht-gang{grid-template-columns:repeat(2,1fr)}}
+
+/* Intro: kolumnerna centreras mot varandra sedan brödsmulorna togs bort, 2026-12-19 */
+@media (min-width:901px){.ht-intro2__g{align-items:center}.ht-intro2__text{padding-top:0}.ht-intro2__text p:last-child{margin-bottom:0}.ht-intro2 h1{margin-top:0}}
+
+/* Planlösning och fasader i en rad som skrollar i sidled, 2026-12-19 */
+.ht-ritn-pilar{display:flex;gap:8px}
+.ht-plan2__topp:has(.ht-ritn-pilar){display:flex;justify-content:space-between;align-items:end}
+.ht-ritn-pil{width:44px;height:44px;border:1px solid #000;border-radius:4px;background:transparent;color:#000;display:grid;place-items:center;cursor:pointer;padding:0}
+.ht-ritn-pil:hover{background:#000;color:#fefdf8}
+.ht-ritn-pil:focus-visible,.ht-ritningar:focus-visible{outline:2px solid #404a3a;outline-offset:3px}
+.ht-ritningar{--h:clamp(200px,27vw,390px);--p:clamp(16px,2.6vw,36px);display:flex;gap:clamp(12px,1.6vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:0;margin-top:28px;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:#dcd8c3 transparent;overscroll-behavior-x:contain}
+.ht-ritning{flex:0 0 auto;margin:0 clamp(16px,3vw,48px) 0 0;scroll-snap-align:start}
+.ht-ritning img{display:block;box-sizing:content-box;height:var(--h)!important;width:auto!important;max-width:none!important;aspect-ratio:auto!important;background:transparent;mix-blend-mode:multiply;border-radius:0!important;padding:var(--p) var(--p) var(--p) 0}
+.ht-ritning--fasad img{height:calc(var(--h)*.55)!important;padding:var(--p) var(--p) var(--p) 0}
+.ht-ritningar{align-items:flex-end}
+.ht-ritning--plan img{filter:brightness(1.05) contrast(1.05)}
+.ht-ritning figcaption{margin-top:12px;font-size:14px;color:#7a7a6c}
+@media (max-width:700px){.ht-ritn-pilar{display:none}}
+/* Intro: texten börjar i höjd med namnet */
+@media (min-width:901px){.ht-intro2__g{align-items:start}.ht-intro2__text{padding-top:0}}
+/* Ritningsraden: en ritning i taget, hel och centrerad (inget klipps), 2026-12-19 */
+.ht-ritningar{--rh:clamp(240px,32vw,500px);gap:0;align-items:stretch;scrollbar-width:none;padding-bottom:0}
+.ht-ritningar::-webkit-scrollbar{display:none}
+.ht-ritning{flex:0 0 100%;margin:0;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.ht-ritning img,.ht-ritning--fasad img{box-sizing:border-box;padding:0!important;height:var(--rh)!important;width:100%!important;max-width:100%!important;object-fit:contain;object-position:center bottom;filter:none!important;mix-blend-mode:multiply}
+.ht-ritning--fasad img{height:calc(var(--rh)*.62)!important}
+.ht-ritning figcaption{text-align:center}
+@media (max-width:700px){.ht-ritning img,.ht-ritning--fasad img{height:auto!important}}
+/* Safari: blandningen behöver en egen bakgrund i skrollraden */
+.ht-ritningar{background:#fefdf8}
+.ht-ritning--plan img{mix-blend-mode:normal}
+.ht-ritning--fasad img{mix-blend-mode:normal}
+/* Alla fyra fasader på samma bild, samma skala, 2026-12-19 */
+.ht-ritning--fasader{justify-content:center}
+.ht-fasadgrid{width:100%;max-width:1100px;display:grid;gap:clamp(20px,3vw,44px)}
+.ht-fasadrad{display:flex;gap:clamp(24px,5vw,80px);align-items:flex-end}
+.ht-fasadrad figure{margin:0;min-width:0}
+.ht-ritning .ht-fasadrad img{width:100%!important;height:auto!important;aspect-ratio:var(--ar)!important;max-width:100%!important;padding:0!important;object-fit:fill;mix-blend-mode:normal}
+.ht-fasadrad figcaption{margin-top:8px;font-size:13px;color:#7a7a6c;text-align:left}
