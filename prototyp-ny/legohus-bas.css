@@ -135,7 +135,7 @@
 .huvud:not(.fast){background:rgba(254,253,248,.55)!important}
 .huvud.fast{background:rgba(254,253,248,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
 /* Över en toppbild (kontakt m.fl.): mörk, lätt ton så att vita ikoner syns */
-body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast){background:rgba(20,22,18,.16)!important;box-shadow:0 1px 0 rgba(255,255,255,.12)!important}
+body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast){background:rgba(20,22,18,.16)!important;box-shadow:none!important}
 
 /* Brödsmulor (Hem / Hus / …) dolda på alla undersidor, 2026-12-19 */
 .ht-smula,.hv-smula,.u-smula{display:none!important}
