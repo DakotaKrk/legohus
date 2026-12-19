@@ -139,3 +139,7 @@ body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast){background:rgba(20,2
 
 /* Brödsmulor (Hem / Hus / …) dolda på alla undersidor, 2026-12-19 */
 .ht-smula,.hv-smula,.u-smula{display:none!important}
+
+/* Ny ordbild LEGOHUS (Aquavit), 2026-12-19 */
+.logga img[src*="legohus-ordbild"]{height:20px!important;width:auto}
+.fa__kontakt img[src*="legohus-ordbild"]{height:22px!important;width:auto}
