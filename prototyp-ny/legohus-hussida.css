@@ -218,3 +218,10 @@ main.ht .ht-faktarad{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;m
 /* Samma avstånd från rubriken till fasaderna som till planritningen */
 .ht-ritningar{margin-top:28px}
 .ht-fasadgrid{margin-top:20px}
+/* Guidekort som på övriga sidor: lika stora bilder, text under utan ruta, 2026-12-19 */
+.ht-guide{background:none!important;border-radius:0!important;overflow:visible!important}
+.ht-guide img{width:100%!important;height:auto!important;aspect-ratio:3/2!important;object-fit:cover!important;border-radius:4px!important}
+.ht-guide__text{padding:16px 0 0!important;gap:6px!important}
+.ht-guide__rubrik{font-size:20px!important;line-height:1.25!important;color:#000}
+.ht-guide__ingress{font-size:15px!important}
+.ht-guide__las{display:none!important}

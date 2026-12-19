@@ -166,3 +166,13 @@
 .hd-uppslag .hd-bild--bred,.hd-uppslag:nth-child(even) .hd-bild--bred{grid-column:2/3}
 .hd-uppslag .hd-text,.hd-uppslag:nth-child(even) .hd-text{grid-column:1/-1}
 .hd-tak__g,.hd-val__g{grid-template-columns:1fr}}
+/* Lugnare rubriker (som Sommarnöjen: H1 ca 44px, H2 ca 32px), 2026-12-19 */
+.hl h1,.hd-intro h1{font-size:clamp(34px,3.2vw,46px)!important;line-height:1.1!important}
+.hd-intro__g{align-items:start!important}
+.hd-intro__text p{font-size:17px!important}
+.hk-huvud h2,.hk-faq h2,.hd-takform h2,.hl-guider__topp h2,.hk-las h2{font-size:clamp(26px,2.4vw,32px)!important;line-height:1.15!important}
+.hk-huvud{align-items:start!important}
+.hd-text h2{font-size:clamp(24px,2vw,28px)!important}
+.hd-val h2,.hd-ide h3{font-size:clamp(22px,1.8vw,26px)!important}
+.hd-tak h3,.hk-fyra h3,.hk-tre h3{font-size:20px!important}
+.hk-las__g h3,.hl-guide__titel{font-size:19px!important}
