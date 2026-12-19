@@ -5,7 +5,7 @@
 
 /* ---------- Grundvärden ---------- */
 .u[data-sajt=hus]{
-  --lh-papper:#fdfcf3;--lh-ton:#f4f1e3;--lh-svart:#000;--lh-gra:#3f4138;--lh-dov:#7a7a6c;
+  --lh-papper:#fefdf8;--lh-ton:#f4f1e3;--lh-svart:#000;--lh-gra:#3f4138;--lh-dov:#7a7a6c;
   --lh-linje:#dcd8c3;--lh-mossa:#404a3a;--lh-mossa-mork:#2f372a;
   --lh-rub:"Sorts Mill Goudy",Georgia,serif;--lh-text:"Figtree",system-ui,sans-serif;
   --u-pf:var(--lh-text);--u-h1f:var(--lh-rub);--u-h2f:var(--lh-rub);
@@ -79,14 +79,14 @@
 .ah-knapp{background:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.28)!important}
 .ah-knapp:focus-visible,.ah-panel :focus-visible{outline:2px solid #404a3a!important}
 .ah-ava{background:#404a3a!important}
-.ah-panel{background:#fdfcf3!important;color:#000!important}
+.ah-panel{background:#fefdf8!important;color:#000!important}
 .ah-topp{background:#f4f1e3!important;border-bottom:1px solid #dcd8c3!important}
 .ah-under{color:#3f4138!important}
 .ah-msg a{color:#404a3a!important}
 .ah-till{background:#000!important}
 .ah-chip{border:1px solid #dcd8c3!important;color:#000!important}
 .ah-chip:hover{background:#f4f1e3!important}
-.ah-form{border-top:1px solid #dcd8c3!important;background:#fdfcf3!important}
+.ah-form{border-top:1px solid #dcd8c3!important;background:#fefdf8!important}
 .ah-form input{border:1px solid #dcd8c3!important;color:#000!important}
 .ah-skicka{background:#404a3a!important}
 
@@ -96,43 +96,46 @@
 
 
 /* ---------- Sidfoten: samma gröna sidfot som på startsidan (kopierad från hus/index.html) ---------- */
-.fa{background:#404a3a;color:#fdfcf3;font:400 16px/1.5 var(--text)}
+.fa{background:#404a3a;color:#fefdf8;font:400 16px/1.5 var(--text)}
 .fa a{color:inherit;text-decoration:none}
 .fa .u-dold{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .fa__inre{max-width:1280px;margin:0 auto;padding:120px 6vw 36px}
-.fa__topp{display:grid;grid-template-columns:7fr 5fr;gap:96px;align-items:end;padding-bottom:96px;border-bottom:1px solid rgba(253,252,243,.18)}
-.fa__topp h2{font:400 clamp(42px,3.2vw + 14px,64px)/1.05 var(--rubrik);letter-spacing:-.01em;margin:0;color:#fdfcf3;max-width:11em;text-wrap:balance}
-.fa__brev p{margin:0 0 22px;font-size:17px;color:rgba(253,252,243,.75)}
+.fa__topp{display:grid;grid-template-columns:7fr 5fr;gap:96px;align-items:end;padding-bottom:96px;border-bottom:1px solid rgba(254,253,248,.18)}
+.fa__topp h2{font:400 clamp(42px,3.2vw + 14px,64px)/1.05 var(--rubrik);letter-spacing:-.01em;margin:0;color:#fefdf8;max-width:11em;text-wrap:balance}
+.fa__brev p{margin:0 0 22px;font-size:17px;color:rgba(254,253,248,.75)}
 .fa__brev p a,.fa__ul{text-decoration:underline!important;text-underline-offset:4px;text-decoration-thickness:1px}
-.fa .fa__form{display:flex;align-items:center;gap:16px;border-bottom:1px solid rgba(253,252,243,.55);padding-bottom:6px;margin:0}
-.fa .fa__form input{flex:1;min-width:0;background:transparent;border:0;border-radius:0;padding:10px 0;font:400 18px/1.4 var(--text);color:#fdfcf3;outline:none;box-shadow:none}
-.fa .fa__form input::placeholder{color:rgba(253,252,243,.55)}
-.fa .fa__form:focus-within{border-bottom-color:#fdfcf3}
-.fa .fa__form button{background:none;border:0;padding:10px 0;font:500 16px/1 var(--text);color:#fdfcf3;cursor:pointer;height:auto}
+.fa .fa__form{display:flex;align-items:center;gap:16px;border-bottom:1px solid rgba(254,253,248,.55);padding-bottom:6px;margin:0}
+.fa .fa__form input{flex:1;min-width:0;background:transparent;border:0;border-radius:0;padding:10px 0;font:400 18px/1.4 var(--text);color:#fefdf8;outline:none;box-shadow:none}
+.fa .fa__form input::placeholder{color:rgba(254,253,248,.55)}
+.fa .fa__form:focus-within{border-bottom-color:#fefdf8}
+.fa .fa__form button{background:none;border:0;padding:10px 0;font:500 16px/1 var(--text);color:#fefdf8;cursor:pointer;height:auto}
 .fa .fa__form button:hover{text-decoration:underline;text-underline-offset:4px}
-.fa .fa__form button:focus-visible,.fa a:focus-visible{outline:2px solid #fdfcf3;outline-offset:3px}
+.fa .fa__form button:focus-visible,.fa a:focus-visible{outline:2px solid #fefdf8;outline-offset:3px}
 .fa__val{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
-.fa__val .fa__knapp{display:inline-block;padding:14px 24px;border-radius:4px;background:#fdfcf3;color:#000;font:500 15px/1.2 var(--text);transition:background .15s}
+.fa__val .fa__knapp{display:inline-block;padding:14px 24px;border-radius:4px;background:#fefdf8;color:#000;font:500 15px/1.2 var(--text);transition:background .15s}
 .fa__val .fa__knapp:hover{background:#fff}
-.fa__val .fa__lank{font:400 15px/1.2 var(--text);color:#fdfcf3;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.fa__val .fa__lank{font:400 15px/1.2 var(--text);color:#fefdf8;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .fa__val .fa__lank:hover{text-decoration-thickness:2px}
 .fa__mitt{display:grid;grid-template-columns:4fr 2fr 2fr 2fr;gap:40px;padding:64px 0 90px}
 .fa__kontakt img{height:26px;width:auto;filter:brightness(0) invert(1);margin:0}
-.fa__kontakt p{margin:22px 0 0;line-height:1.8;color:rgba(253,252,243,.78)}
-.fa__kol h3{font:400 22px/1.2 var(--rubrik);margin:0 0 18px;color:#fdfcf3}
-.fa__kol a{display:block;margin:0 0 10px;color:rgba(253,252,243,.78)}
-.fa__kol a:hover,.fa__kontakt a:hover{color:#fdfcf3}
-.fa__botten{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:rgba(253,252,243,.6)}
+.fa__kontakt p{margin:22px 0 0;line-height:1.8;color:rgba(254,253,248,.78)}
+.fa__kol h3{font:400 22px/1.2 var(--rubrik);margin:0 0 18px;color:#fefdf8}
+.fa__kol a{display:block;margin:0 0 10px;color:rgba(254,253,248,.78)}
+.fa__kol a:hover,.fa__kontakt a:hover{color:#fefdf8}
+.fa__botten{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:rgba(254,253,248,.6)}
 @media(max-width:900px){.fa__inre{padding:80px 22px 32px}.fa__topp{grid-template-columns:1fr;gap:40px;padding-bottom:64px}.fa__topp h2{font-size:46px}.fa__mitt{grid-template-columns:1fr 1fr;gap:40px 24px;padding:48px 0 64px}.fa__kontakt{grid-column:1/-1}}
 
 /* Överrubriker på mörka (mossgröna) rutor ska synas */
 .u[data-sajt=hus] :is(.rg-svar,.tk-svar,.off-pris,.kalkyl__svar,.u-siffror div,.rg-tva div) .u-etikett,
-.u[data-sajt=hus] :is(.rg-svar,.tk-svar,.off-pris,.kalkyl__svar) :is(p,span,small){color:rgba(253,252,243,.8)!important}
+.u[data-sajt=hus] :is(.rg-svar,.tk-svar,.off-pris,.kalkyl__svar) :is(p,span,small){color:rgba(254,253,248,.8)!important}
 
 
 /* ---------- Menyraden: följer med som förut, med suddig genomskinlig bakgrund (frostat glas) ---------- */
 .huvud{-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);transition:background-color .3s ease,box-shadow .3s ease}
-.huvud:not(.fast){background:rgba(253,252,243,.55)!important}
-.huvud.fast{background:rgba(253,252,243,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
+.huvud:not(.fast){background:rgba(254,253,248,.55)!important}
+.huvud.fast{background:rgba(254,253,248,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
 /* Över en toppbild (kontakt m.fl.): mörk, lätt ton så att vita ikoner syns */
 body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast){background:rgba(20,22,18,.16)!important;box-shadow:0 1px 0 rgba(255,255,255,.12)!important}
+
+/* Brödsmulor (Hem / Hus / …) dolda på alla undersidor, 2026-12-19 */
+.ht-smula,.hv-smula,.u-smula{display:none!important}

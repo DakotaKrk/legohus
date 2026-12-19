@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#404a3a;--varm:#f4f1e3;--sand:#f4f1e3;--brun:#000000;--brun2:#3f4138;--svart:#000;--creme:#fdfcf3;--gra:#fcfcfc;--tan:#404a3a;--kant:#e4e4e4;--linje:#e8e8e8;--mork:#000000;--rubrik:"Jost",futura-pt,"Century Gothic",sans-serif;--text:"DM Sans",system-ui,sans-serif;--pad:24px}
+:root{--navy:#404a3a;--varm:#f4f1e3;--sand:#f4f1e3;--brun:#000000;--brun2:#3f4138;--svart:#000;--creme:#fefdf8;--gra:#fcfcfc;--tan:#404a3a;--kant:#e4e4e4;--linje:#e8e8e8;--mork:#000000;--rubrik:"Jost",futura-pt,"Century Gothic",sans-serif;--text:"DM Sans",system-ui,sans-serif;--pad:24px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font:400 16px/24px var(--text);color:#000;background:#fff}
@@ -221,14 +221,14 @@ h1,h2,h3{font-family:var(--rubrik);margin:0}
 .form input,.form textarea,.form select{width:100%;border:1px solid #e3e3e3;border-radius:4px;padding:15px 14px;font:400 14px var(--text);background:#fff;color:#000}
 /* Rullistor, Legohus: egen lista i sajtens färger där webbläsaren stöder det, annars den inbyggda */
 select{color:#000000;accent-color:#404a3a}
-select option{background:#fdfcf3;color:#000000}
+select option{background:#fefdf8;color:#000000}
 select option:checked{background:#404a3a;color:#fff}
 @supports (appearance:base-select){
 select,select::picker(select){appearance:base-select}
 select{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;min-height:0}
 select::picker-icon{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;rotate:45deg;translate:0 -2px;transition:rotate .2s cubic-bezier(.23,1,.32,1),translate .2s cubic-bezier(.23,1,.32,1)}
 select:open::picker-icon{rotate:225deg;translate:0 2px}
-select::picker(select){border:1px solid #e4d8c8;border-radius:12px;background:#fdfcf3;padding:6px;margin:6px 0;box-sizing:border-box;min-width:max(anchor-size(width),180px);max-width:min(360px,calc(100vw - 24px));box-shadow:0 14px 36px rgba(61,30,15,.16),0 2px 6px rgba(61,30,15,.06);opacity:0;transform:translateY(-4px) scale(.98);transform-origin:top left;transition:opacity .16s cubic-bezier(.23,1,.32,1),transform .16s cubic-bezier(.23,1,.32,1),overlay .16s allow-discrete,display .16s allow-discrete}
+select::picker(select){border:1px solid #e4d8c8;border-radius:12px;background:#fefdf8;padding:6px;margin:6px 0;box-sizing:border-box;min-width:max(anchor-size(width),180px);max-width:min(360px,calc(100vw - 24px));box-shadow:0 14px 36px rgba(61,30,15,.16),0 2px 6px rgba(61,30,15,.06);opacity:0;transform:translateY(-4px) scale(.98);transform-origin:top left;transition:opacity .16s cubic-bezier(.23,1,.32,1),transform .16s cubic-bezier(.23,1,.32,1),overlay .16s allow-discrete,display .16s allow-discrete}
 select:open::picker(select){opacity:1;transform:none}
 @starting-style{select:open::picker(select){opacity:0;transform:translateY(-4px) scale(.98)}}
 select option{display:flex;align-items:center;gap:10px;min-height:40px;padding:8px 14px;border-radius:8px;background:transparent;color:#000000;font-weight:500;cursor:pointer;transition:background-color .15s ease}
@@ -369,7 +369,7 @@ select option:disabled{color:#9a8f85;cursor:default}
 .film video{aspect-ratio:16/9;width:100%;object-fit:cover}
 
 /* ── Ljust och varmt tema ── */
-body{color:var(--brun);background:#fdfcf3}
+body{color:var(--brun);background:#fefdf8}
 .remsa{background:var(--sand);color:var(--brun)}
 .remsa a{border-color:rgba(0,0,0,.35)!important;color:var(--brun)}
 .remsa a:hover{background:var(--navy);color:#fff}
@@ -387,7 +387,7 @@ body{color:var(--brun);background:#fdfcf3}
 .kontur-rund,.knapp-kontur,.kontur-svart{border-color:var(--brun);color:var(--brun)}
 .kontur-rund:hover,.knapp-kontur:hover,.kontur-svart:hover{background:var(--brun);color:#fff}
 .platta__lista .vald i{border-color:var(--navy)}
-.vision,.guider{background:#fdfcf3}
+.vision,.guider{background:#fefdf8}
 .kollektion,.paket{background:var(--varm)}
 .fot{background:var(--sand);color:var(--brun)}
 .fot img{filter:none}
@@ -452,7 +452,7 @@ body{color:var(--brun);background:#fdfcf3}
 @media (prefers-reduced-motion:reduce){.guide,.guide .guide__bild img,.guide__las svg{transition:none}.guide:hover{transform:none}.guide:hover .guide__bild img{transform:none}}
 
 /* Sidfot som förlagan: mörk, e-postfält i bandet, kontakt i vänsterspalten */
-.fot.fot--hv{background:#404a3a;color:#fdfcf3}
+.fot.fot--hv{background:#404a3a;color:#fefdf8}
 .fot--hv img{filter:brightness(0) invert(1)!important}
 .fot--hv .fot__band{border-bottom:0;padding:64px 0 40px}
 .fot--hv .fot__band .inre{align-items:end}
@@ -481,7 +481,7 @@ body{color:var(--brun);background:#fdfcf3}
 <link rel="stylesheet" href="prototyp-ny/platta.css?v=5">
 <link rel="stylesheet" href="prototyp-ny/helhus.css?v=6">
 <style>/* Genomskinligt sidhuvud som hos Sommarnöjen: ingen list, ligger på bilden; blir beige när man skrollar */.huvud{background:transparent!important;box-shadow:none!important;transition:background-color .3s ease,color .3s ease,box-shadow .3s ease}.huvud.fast{background:var(--varm)!important;box-shadow:0 1px 0 rgba(0,0,0,.08)!important}body:has(main>.hero:first-child) .huvud{margin-bottom:-61px}body:has(main>.hero:first-child) .huvud:not(.fast) .ikonknapp{color:#fff}body:has(main>.hero:first-child) .huvud:not(.fast) .logga img{filter:brightness(0) invert(1)}@media (max-width:767px){body:has(main>.hero:first-child) .huvud{margin-bottom:-52px}}</style><style>/* Heron fyller hela skärmen; texten och knappen längre ner i nedre delen */@media (min-width:561px){.hero{height:100svh!important;min-height:560px}
-body:has(>.prov) .hero{height:calc(100svh - 30px)!important;min-height:530px}.hero .inre{justify-content:flex-end;padding-bottom:clamp(56px,13vh,150px)}.hero p{line-height:1.5;margin:14px 0 26px}}</style><style>/* Menyn i ny form v2: symmetrisk, grupperna i två kolumner */.lada__grupper{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:6px 0 18px}.lada__sekt:nth-child(2){grid-column:1;grid-row:2}.lada__sekt:nth-child(3){grid-column:2;grid-row:1/3}.lada__grupper .lada__grupp{padding:18px 0 6px 28px}.lada__sekt:nth-child(n+2) .lada__grupp{padding-left:0}.lada__sekt:nth-child(2) .lada__grupp{padding-left:28px}.lada__grupper ul a{padding-left:28px!important;padding-right:0!important}.lada__sekt:nth-child(3) ul a{padding-left:0!important}.lada__panel>ul:first-of-type a{padding-right:28px}body:has(.lada.oppen) .prov-hem{display:none}@media (max-width:339px){.lada__grupper{grid-template-columns:1fr}.lada__sekt:nth-child(3){grid-column:auto;grid-row:auto}.lada__sekt:nth-child(3) .lada__grupp,.lada__sekt:nth-child(3) ul a{padding-left:28px!important}}</style><style>/* Menyn i ny form (2026-12-13): tätare, varm beige, stora rubriklänkar utan ikoner, små grupper i rost */.lada__bak{background:rgba(0,0,0,.42);backdrop-filter:blur(2px)}.lada__panel{width:min(400px,100vw);background:#fdfcf3;padding-bottom:24px;display:flex;flex-direction:column}.lada__topp{height:64px;padding:0 20px 0 28px;background:#fdfcf3;border-bottom:1px solid rgba(0,0,0,.1)}.lada__topp b{font:600 11px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--brun2)}.lada__stang{color:var(--brun)}.lada__stang:hover{background:rgba(0,0,0,.06)}.lada__panel li a svg:not(.pil){display:none}.lada__panel li a,.lada__panel li:first-child a{border:0;height:auto;padding:0 28px;gap:10px;color:var(--brun);transition:color .2s ease,translate .2s ease}.lada__panel li a:hover{background:none;color:var(--navy);translate:4px 0}.lada__panel>ul:first-of-type{padding:18px 0 14px;border-bottom:1px solid rgba(0,0,0,.1)}.lada__panel>ul:first-of-type a{font:500 23px/1.15 var(--rubrik);letter-spacing:-.01em;padding-top:7px;padding-bottom:7px}.lada__panel li a .pil{color:var(--tan)}.lada__grupp{color:var(--navy);font-size:10.5px;letter-spacing:.14em;padding:20px 28px 6px}.lada__panel .lada__grupper li a{font:400 15px/1.3 var(--text);color:var(--brun2);padding-top:6px;padding-bottom:6px}.lada__panel .lada__grupper li a:hover{color:var(--navy)}.lada__fot{margin-top:auto;padding:24px 28px 0;gap:12px;border-top:1px solid rgba(0,0,0,.1);margin-left:0}.lada__fot .kontur-rund{background:var(--navy);border-color:var(--navy);color:#fff;font-size:14px;padding:11px 20px}.lada__fot .kontur-rund:hover{background:var(--brun);border-color:var(--brun)}.lada__fot .kontur-rund:active{transform:scale(.97)}.lada__fot a:not(.kontur-rund){font-size:14px;color:var(--brun2)}@media (prefers-reduced-motion:reduce){.lada__panel li a{transition:none}.lada__panel li a:hover{translate:none}}</style><style>/* Filmen över hela bredden: texten ovanför, filmen från kant till kant */.film{padding:110px 0 0}.film .inre{display:grid;grid-template-columns:1fr;gap:48px}.film .inre>div{display:grid;grid-template-columns:1fr;justify-items:center;gap:18px;text-align:center;max-width:680px;margin:0 auto}.film .inre>div .h2{max-width:none;margin:0}.film .inre>div p{margin:0 0 8px;max-width:620px}.film .inre>div .knapp-kontur{justify-self:center}.film video{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-radius:0;aspect-ratio:21/9;display:block}@media (max-width:760px){.film{padding:70px 0 0}.film .inre{gap:28px}.film .inre>div{grid-template-columns:1fr;text-align:center;justify-items:center}.film .inre>div .h2{grid-row:auto;margin:0 auto}.film .inre>div .knapp-kontur{justify-self:center}.film video{aspect-ratio:16/9}}</style><style>/* Rubriken ligger i filmen, genomskinligt */.film{padding:0!important}.film .inre{display:grid!important;grid-template-columns:1fr!important;gap:0!important;max-width:none!important;padding:0!important}.film .inre>div,.film video{grid-area:1/1}.film video{width:100%!important;margin-left:0!important}.film .inre>div{position:relative;z-index:1;align-self:center;justify-self:center;max-width:none;margin:0;pointer-events:none;padding:0 24px}.film .inre>div .h2{color:#fff;text-shadow:0 2px 28px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.3);font-size:clamp(34px,4.6vw,64px);line-height:1.08;text-align:center}@media (max-width:760px){.film video{aspect-ratio:4/3!important}}</style><style>/* Mer luft mellan avsnitten */@media (min-width:761px){main>.vision{padding-top:120px!important;padding-bottom:130px!important}main>.kollektion{padding-top:110px!important;padding-bottom:130px!important}main>.faq{padding-top:130px!important;padding-bottom:60px!important}main>.anmalan{padding-top:100px!important;padding-bottom:130px!important}main>.loften{padding-top:48px!important;padding-bottom:48px!important}}@media (max-width:760px){main>.vision,main>.kollektion,main>.anmalan{padding-top:72px!important;padding-bottom:80px!important}main>.faq{padding-top:80px!important}}</style><style>/* Menyn v3: undermenyer, markerad sida, mjuk stängning, större tryckytor */.lada{transition:visibility 0s .3s}.lada.oppen{transition-delay:0s}html.lada-last,html.lada-last body{overflow:hidden}.lada__panel{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:max(24px,env(safe-area-inset-bottom))}.lada__har{display:grid;grid-template-columns:1fr auto;align-items:center}.lada__ut{width:44px;height:44px;margin-right:16px;border:0;border-radius:50%;background:none;color:var(--tan);cursor:pointer;display:grid;place-items:center;transition:background .2s ease}.lada__ut:hover{background:rgba(0,0,0,.06)}.lada__ut .pil{margin:0!important;transition:rotate .25s cubic-bezier(.23,1,.32,1)}.lada__ut[aria-expanded=true] .pil{rotate:90deg}.lada__under{grid-column:1/-1;padding:2px 0 10px!important;margin:0 28px 6px!important;border-left:1px solid rgba(0,0,0,.14)}.lada__panel .lada__under li a{font:400 15.5px/1.3 var(--text)!important;letter-spacing:0!important;color:var(--brun2);padding:8px 0 8px 16px!important}.lada__under[hidden]{display:none}.lada__panel a[aria-current=page]{color:var(--navy)!important}.lada__panel>*{flex-shrink:0}.lada__panel a:focus-visible,.lada__panel button:focus-visible{outline:2px solid var(--navy);outline-offset:2px}.lada__panel a:focus-visible{border-radius:4px}@media (pointer:coarse){.lada__panel .lada__grupper li a{padding-top:10px;padding-bottom:10px}.lada__panel .lada__under li a{padding-top:11px!important;padding-bottom:11px!important}.lada__stang{width:44px;height:44px}}@media (prefers-reduced-motion:reduce){.lada,.lada__panel,.lada__bak,.lada__ut .pil{transition:none!important}}</style><style>/* Mobil-hero som på datorn: hela skärmen, klar bild, texten vänsterställd i nedre delen */@media (max-width:560px){.hero{height:100svh!important;min-height:560px!important;max-height:none!important;background:#362d0c!important}.hero picture{inset:0!important}.hero img{object-position:50% 100%!important}.hero::after{display:none!important}.hero .inre{justify-content:flex-end!important;align-items:flex-start!important;text-align:left!important;padding:0 var(--pad) max(40px,calc(env(safe-area-inset-bottom) + 32px))!important}.hero h1{font-size:clamp(34px,10.4vw,44px)!important;line-height:1.08!important;text-shadow:0 1px 2px rgba(0,0,0,.35),0 2px 22px rgba(0,0,0,.5)}.hero p{text-shadow:0 1px 2px rgba(0,0,0,.45),0 1px 14px rgba(0,0,0,.5)}.hero p{margin:12px 0 22px!important;max-width:22em}.hero .knapp-pill{align-self:flex-start!important}body:has(>.prov) .hero{height:calc(100svh - 48px)!important;min-height:512px!important}}</style><style>/* Sidhuvudet över toppbilden på undersidor som börjar med en bild (kontakt m.fl.) */body:has(main>.hv>.hv-hjalte:first-child) .huvud{margin-bottom:-61px}body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast) .ikonknapp{color:#fff}body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast) .logga img{filter:brightness(0) invert(1)}main>.hv>.hv-hjalte:first-child{position:relative}main>.hv>.hv-hjalte:first-child::before{content:"";position:absolute;inset:0 0 auto 0;height:130px;background:linear-gradient(180deg,rgba(30,20,12,.42),rgba(30,20,12,0));pointer-events:none;z-index:1}@media (max-width:767px){body:has(main>.hv>.hv-hjalte:first-child) .huvud{margin-bottom:-52px}main>.hv>.hv-hjalte:first-child::before{height:90px}}</style><style>/* Stora skärmar: hero-texten och sidhuvudet följer skärmens storlek, så att de ser ut som på en laptop – samma andel av skärmen, vid vänsterkanten */
+body:has(>.prov) .hero{height:calc(100svh - 30px)!important;min-height:530px}.hero .inre{justify-content:flex-end;padding-bottom:clamp(56px,13vh,150px)}.hero p{line-height:1.5;margin:14px 0 26px}}</style><style>/* Menyn i ny form v2: symmetrisk, grupperna i två kolumner */.lada__grupper{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:6px 0 18px}.lada__sekt:nth-child(2){grid-column:1;grid-row:2}.lada__sekt:nth-child(3){grid-column:2;grid-row:1/3}.lada__grupper .lada__grupp{padding:18px 0 6px 28px}.lada__sekt:nth-child(n+2) .lada__grupp{padding-left:0}.lada__sekt:nth-child(2) .lada__grupp{padding-left:28px}.lada__grupper ul a{padding-left:28px!important;padding-right:0!important}.lada__sekt:nth-child(3) ul a{padding-left:0!important}.lada__panel>ul:first-of-type a{padding-right:28px}body:has(.lada.oppen) .prov-hem{display:none}@media (max-width:339px){.lada__grupper{grid-template-columns:1fr}.lada__sekt:nth-child(3){grid-column:auto;grid-row:auto}.lada__sekt:nth-child(3) .lada__grupp,.lada__sekt:nth-child(3) ul a{padding-left:28px!important}}</style><style>/* Menyn i ny form (2026-12-13): tätare, varm beige, stora rubriklänkar utan ikoner, små grupper i rost */.lada__bak{background:rgba(0,0,0,.42);backdrop-filter:blur(2px)}.lada__panel{width:min(400px,100vw);background:#fefdf8;padding-bottom:24px;display:flex;flex-direction:column}.lada__topp{height:64px;padding:0 20px 0 28px;background:#fefdf8;border-bottom:1px solid rgba(0,0,0,.1)}.lada__topp b{font:600 11px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--brun2)}.lada__stang{color:var(--brun)}.lada__stang:hover{background:rgba(0,0,0,.06)}.lada__panel li a svg:not(.pil){display:none}.lada__panel li a,.lada__panel li:first-child a{border:0;height:auto;padding:0 28px;gap:10px;color:var(--brun);transition:color .2s ease,translate .2s ease}.lada__panel li a:hover{background:none;color:var(--navy);translate:4px 0}.lada__panel>ul:first-of-type{padding:18px 0 14px;border-bottom:1px solid rgba(0,0,0,.1)}.lada__panel>ul:first-of-type a{font:500 23px/1.15 var(--rubrik);letter-spacing:-.01em;padding-top:7px;padding-bottom:7px}.lada__panel li a .pil{color:var(--tan)}.lada__grupp{color:var(--navy);font-size:10.5px;letter-spacing:.14em;padding:20px 28px 6px}.lada__panel .lada__grupper li a{font:400 15px/1.3 var(--text);color:var(--brun2);padding-top:6px;padding-bottom:6px}.lada__panel .lada__grupper li a:hover{color:var(--navy)}.lada__fot{margin-top:auto;padding:24px 28px 0;gap:12px;border-top:1px solid rgba(0,0,0,.1);margin-left:0}.lada__fot .kontur-rund{background:var(--navy);border-color:var(--navy);color:#fff;font-size:14px;padding:11px 20px}.lada__fot .kontur-rund:hover{background:var(--brun);border-color:var(--brun)}.lada__fot .kontur-rund:active{transform:scale(.97)}.lada__fot a:not(.kontur-rund){font-size:14px;color:var(--brun2)}@media (prefers-reduced-motion:reduce){.lada__panel li a{transition:none}.lada__panel li a:hover{translate:none}}</style><style>/* Filmen över hela bredden: texten ovanför, filmen från kant till kant */.film{padding:110px 0 0}.film .inre{display:grid;grid-template-columns:1fr;gap:48px}.film .inre>div{display:grid;grid-template-columns:1fr;justify-items:center;gap:18px;text-align:center;max-width:680px;margin:0 auto}.film .inre>div .h2{max-width:none;margin:0}.film .inre>div p{margin:0 0 8px;max-width:620px}.film .inre>div .knapp-kontur{justify-self:center}.film video{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-radius:0;aspect-ratio:21/9;display:block}@media (max-width:760px){.film{padding:70px 0 0}.film .inre{gap:28px}.film .inre>div{grid-template-columns:1fr;text-align:center;justify-items:center}.film .inre>div .h2{grid-row:auto;margin:0 auto}.film .inre>div .knapp-kontur{justify-self:center}.film video{aspect-ratio:16/9}}</style><style>/* Rubriken ligger i filmen, genomskinligt */.film{padding:0!important}.film .inre{display:grid!important;grid-template-columns:1fr!important;gap:0!important;max-width:none!important;padding:0!important}.film .inre>div,.film video{grid-area:1/1}.film video{width:100%!important;margin-left:0!important}.film .inre>div{position:relative;z-index:1;align-self:center;justify-self:center;max-width:none;margin:0;pointer-events:none;padding:0 24px}.film .inre>div .h2{color:#fff;text-shadow:0 2px 28px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.3);font-size:clamp(34px,4.6vw,64px);line-height:1.08;text-align:center}@media (max-width:760px){.film video{aspect-ratio:4/3!important}}</style><style>/* Mer luft mellan avsnitten */@media (min-width:761px){main>.vision{padding-top:120px!important;padding-bottom:130px!important}main>.kollektion{padding-top:110px!important;padding-bottom:130px!important}main>.faq{padding-top:130px!important;padding-bottom:60px!important}main>.anmalan{padding-top:100px!important;padding-bottom:130px!important}main>.loften{padding-top:48px!important;padding-bottom:48px!important}}@media (max-width:760px){main>.vision,main>.kollektion,main>.anmalan{padding-top:72px!important;padding-bottom:80px!important}main>.faq{padding-top:80px!important}}</style><style>/* Menyn v3: undermenyer, markerad sida, mjuk stängning, större tryckytor */.lada{transition:visibility 0s .3s}.lada.oppen{transition-delay:0s}html.lada-last,html.lada-last body{overflow:hidden}.lada__panel{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:max(24px,env(safe-area-inset-bottom))}.lada__har{display:grid;grid-template-columns:1fr auto;align-items:center}.lada__ut{width:44px;height:44px;margin-right:16px;border:0;border-radius:50%;background:none;color:var(--tan);cursor:pointer;display:grid;place-items:center;transition:background .2s ease}.lada__ut:hover{background:rgba(0,0,0,.06)}.lada__ut .pil{margin:0!important;transition:rotate .25s cubic-bezier(.23,1,.32,1)}.lada__ut[aria-expanded=true] .pil{rotate:90deg}.lada__under{grid-column:1/-1;padding:2px 0 10px!important;margin:0 28px 6px!important;border-left:1px solid rgba(0,0,0,.14)}.lada__panel .lada__under li a{font:400 15.5px/1.3 var(--text)!important;letter-spacing:0!important;color:var(--brun2);padding:8px 0 8px 16px!important}.lada__under[hidden]{display:none}.lada__panel a[aria-current=page]{color:var(--navy)!important}.lada__panel>*{flex-shrink:0}.lada__panel a:focus-visible,.lada__panel button:focus-visible{outline:2px solid var(--navy);outline-offset:2px}.lada__panel a:focus-visible{border-radius:4px}@media (pointer:coarse){.lada__panel .lada__grupper li a{padding-top:10px;padding-bottom:10px}.lada__panel .lada__under li a{padding-top:11px!important;padding-bottom:11px!important}.lada__stang{width:44px;height:44px}}@media (prefers-reduced-motion:reduce){.lada,.lada__panel,.lada__bak,.lada__ut .pil{transition:none!important}}</style><style>/* Mobil-hero som på datorn: hela skärmen, klar bild, texten vänsterställd i nedre delen */@media (max-width:560px){.hero{height:100svh!important;min-height:560px!important;max-height:none!important;background:#362d0c!important}.hero picture{inset:0!important}.hero img{object-position:50% 100%!important}.hero::after{display:none!important}.hero .inre{justify-content:flex-end!important;align-items:flex-start!important;text-align:left!important;padding:0 var(--pad) max(40px,calc(env(safe-area-inset-bottom) + 32px))!important}.hero h1{font-size:clamp(34px,10.4vw,44px)!important;line-height:1.08!important;text-shadow:0 1px 2px rgba(0,0,0,.35),0 2px 22px rgba(0,0,0,.5)}.hero p{text-shadow:0 1px 2px rgba(0,0,0,.45),0 1px 14px rgba(0,0,0,.5)}.hero p{margin:12px 0 22px!important;max-width:22em}.hero .knapp-pill{align-self:flex-start!important}body:has(>.prov) .hero{height:calc(100svh - 48px)!important;min-height:512px!important}}</style><style>/* Sidhuvudet över toppbilden på undersidor som börjar med en bild (kontakt m.fl.) */body:has(main>.hv>.hv-hjalte:first-child) .huvud{margin-bottom:-61px}body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast) .ikonknapp{color:#fff}body:has(main>.hv>.hv-hjalte:first-child) .huvud:not(.fast) .logga img{filter:brightness(0) invert(1)}main>.hv>.hv-hjalte:first-child{position:relative}main>.hv>.hv-hjalte:first-child::before{content:"";position:absolute;inset:0 0 auto 0;height:130px;background:linear-gradient(180deg,rgba(30,20,12,.42),rgba(30,20,12,0));pointer-events:none;z-index:1}@media (max-width:767px){body:has(main>.hv>.hv-hjalte:first-child) .huvud{margin-bottom:-52px}main>.hv>.hv-hjalte:first-child::before{height:90px}}</style><style>/* Stora skärmar: hero-texten och sidhuvudet följer skärmens storlek, så att de ser ut som på en laptop – samma andel av skärmen, vid vänsterkanten */
 @media (min-width:1441px){
 .hero .inre,.huvud .inre{max-width:none}
 .hero .inre{padding-left:calc(var(--pad) + 2.2vw)}
@@ -576,7 +576,7 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
 .anmalan .under{font-size:16px;max-width:600px;margin-bottom:40px;color:var(--brun2)}
 .anmalan .form{max-width:1120px;background:#fff;border:1px solid #f4f1e3;border-radius:20px;padding:36px;gap:16px 24px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 18px 44px rgba(0,0,0,.08)}
 .anmalan .form>div:first-child,.anmalan .form .falt{gap:16px!important}
-.anmalan .form input:not([type=radio]):not([type=checkbox]),.anmalan .form textarea,.anmalan .form select{border:1px solid #dcd8c3;border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.3;background-color:#fdfcf3;color:var(--brun);transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease}
+.anmalan .form input:not([type=radio]):not([type=checkbox]),.anmalan .form textarea,.anmalan .form select{border:1px solid #dcd8c3;border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.3;background-color:#fefdf8;color:var(--brun);transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease}
 .anmalan .form ::placeholder{color:#7a7a6c;opacity:1}
 .anmalan .form input:not([type=radio]):not([type=checkbox]):hover,.anmalan .form textarea:hover,.anmalan .form select:hover{border-color:#dcd8c3}
 .anmalan .form input:not([type=radio]):not([type=checkbox]):focus,.anmalan .form textarea:focus,.anmalan .form select:focus{outline:0;border-color:var(--navy);background-color:#fff;box-shadow:0 0 0 4px rgba(64,74,58,.14)}
@@ -586,7 +586,7 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
 .anmalan .form-fot{margin-top:8px;padding-top:22px;border-top:1px solid #f0e6d8;font-size:15px;color:var(--brun)}
 .anmalan .form-fot fieldset{gap:8px}
 .anmalan .form-fot legend{margin-right:14px!important;line-height:40px}
-.anmalan .form-fot fieldset label{position:relative;min-width:64px;height:40px;padding:0 18px;justify-content:center;border:1px solid #dcd8c3;border-radius:999px;background:#fdfcf3;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .16s cubic-bezier(.23,1,.32,1)}
+.anmalan .form-fot fieldset label{position:relative;min-width:64px;height:40px;padding:0 18px;justify-content:center;border:1px solid #dcd8c3;border-radius:999px;background:#fefdf8;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .16s cubic-bezier(.23,1,.32,1)}
 .anmalan .form-fot fieldset label:hover{border-color:#dcd8c3}
 .anmalan .form-fot fieldset label:active{transform:scale(.97)}
 .anmalan .form-fot fieldset input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer}
@@ -604,7 +604,7 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
 [data-sajt="hus"] .u-form__falt label{display:grid;grid-template-columns:auto 1fr;gap:8px 6px;align-items:baseline;align-content:start;font-size:15px;font-weight:500;color:var(--brun)}
 [data-sajt="hus"] .u-form__falt label>input,[data-sajt="hus"] .u-form__falt label>textarea{grid-column:1/-1}
 [data-sajt="hus"] .u-form__falt small{color:#7a7a6c;opacity:1}
-[data-sajt="hus"] .u-form__falt input,[data-sajt="hus"] .u-form__falt textarea{border:1px solid #dcd8c3;border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.3;background:#fdfcf3;color:var(--brun);transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease}
+[data-sajt="hus"] .u-form__falt input,[data-sajt="hus"] .u-form__falt textarea{border:1px solid #dcd8c3;border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.3;background:#fefdf8;color:var(--brun);transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease}
 [data-sajt="hus"] .u-form__falt input:hover,[data-sajt="hus"] .u-form__falt textarea:hover{border-color:#dcd8c3}
 [data-sajt="hus"] .u-form__falt input:focus,[data-sajt="hus"] .u-form__falt textarea:focus,[data-sajt="hus"] .u-form__falt input:focus-visible,[data-sajt="hus"] .u-form__falt textarea:focus-visible{outline:0;border-color:var(--navy);background:#fff;box-shadow:0 0 0 4px rgba(64,74,58,.14)}
 [data-sajt="hus"] .u-form__falt textarea{min-height:150px;resize:none}
@@ -616,7 +616,7 @@ document.querySelectorAll('main > *, body > section').forEach(function(el){if(el
 </style>
 <link rel="stylesheet" href="prototyp-ny/hel-bild.css?v=8"><style>.prov,.prov-hem{display:none!important}</style><style>/* Den gula prototypraden är dold här: heron fyller hela skärmen utan de 30 px raden tog */@media (min-width:561px){html body .hero,html body:has(>.prov) .hero{height:100svh!important;min-height:560px!important}}@media (max-width:560px){html body:has(>.prov) .hero{height:100svh!important;min-height:560px!important}}</style>
 <style>/* Vår kollektion, alternativ A (2026-12-17): luftigt, utan ramar och skuggor, text direkt under bilden. Gäller bara .kol */
-.kol{padding:110px 0;background:#fdfcf3}
+.kol{padding:110px 0;background:#fefdf8}
 .kol .inre{max-width:1280px}
 .kol__topp{max-width:640px;margin:0 auto 64px;text-align:center}
 .kol__topp h2{font:500 44px/1.1 var(--rubrik);letter-spacing:-.8px;color:var(--brun);margin:0 0 22px}
@@ -648,7 +648,7 @@ html body .hero h1,.kol__topp h2,.kol__kort strong{font-family:var(--rubrik)!imp
 html body .hero p,html body .hero .knapp-pill,.kol__topp p,.kol__meta,.kol__las{font-family:var(--text)!important}
 </style>
 <style>/* Frågor och svar (2026-12-17): grupperat efter ämne i tre kolumner. Gäller bara .fq */
-.fq{padding:110px 0;background:#fdfcf3;color:var(--brun)}
+.fq{padding:110px 0;background:#fefdf8;color:var(--brun)}
 .fq .inre{max-width:1180px}
 .fq__topp{max-width:640px;margin-bottom:56px}
 .fq h2{font:500 44px/1.1 var(--rubrik);letter-spacing:-.02em;margin:0 0 14px}
@@ -667,7 +667,7 @@ html body .hero p,html body .hero .knapp-pill,.kol__topp p,.kol__meta,.kol__las{
 @media (max-width:900px){.fq{padding:72px 0}.fq h2{font-size:32px}.fq__grupper{grid-template-columns:1fr;gap:32px}}
 </style>
 <style>/* Intresseanmälan (2026-12-17): förslag 1 med rutor. Bara utseende; #form, fältnamn och submit är oförändrade */
-.kf{padding:110px 6vw;background:#fdfcf3;color:#000000}
+.kf{padding:110px 6vw;background:#fefdf8;color:#000000}
 .kf__g{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:4fr 7fr;gap:90px;align-items:start}
 .kf h2{font:500 44px/1.1 var(--rubrik);letter-spacing:-.02em;margin:0 0 14px}
 .kf__intro p{margin:0;font-size:17px;line-height:1.55;color:#3f4138;max-width:30em}
@@ -701,7 +701,7 @@ html body .hero p,html body .hero .knapp-pill,.kol__topp p,.kol__meta,.kol__las{
 @media(max-width:900px){.kf{padding:72px 22px}.kf__g{grid-template-columns:1fr;gap:40px}.kf h2{font-size:34px}.kf .kf__form{grid-template-columns:1fr}.kf .kf__fot button{width:100%}}
 </style>
 <style>/* Färger (2026-12-17): vitt och falurött. Leverantörer borttaget, varannan sektion ljusgrå */
-main>.kol,main>.film,main>.kf{background:#fdfcf3!important}
+main>.kol,main>.film,main>.kf{background:#fefdf8!important}
 main>.vision,main>.fq,main>.loften{background:#f4f1e3!important}
 main>.vision,main>.fq{padding-top:110px;padding-bottom:110px}
 main>.loften{border-top:0!important}
@@ -711,8 +711,8 @@ main>.loften{border-top:0!important}
 .ah-knapp:focus-visible,.ah-panel :focus-visible{outline:2px solid #404a3a!important}
 .ah-ava{background:#404a3a!important}
 .ah-ava::after{box-shadow:0 0 0 2px #000000!important}
-.ah-panel .ah-ava::after{box-shadow:0 0 0 2px #fdfcf3!important}
-.ah-panel{background:#fdfcf3!important;color:#000000!important;box-shadow:0 24px 60px rgba(0,0,0,.28)!important}
+.ah-panel .ah-ava::after{box-shadow:0 0 0 2px #fefdf8!important}
+.ah-panel{background:#fefdf8!important;color:#000000!important;box-shadow:0 24px 60px rgba(0,0,0,.28)!important}
 .ah-topp{background:#f4f1e3!important;border-bottom:1px solid #dcd8c3!important}
 .ah-under{color:#3f4138!important}
 .ah-stang{color:#000000!important}
@@ -722,12 +722,12 @@ main>.loften{border-top:0!important}
 .ah-chip{border:1px solid #dcd8c3!important;color:#000000!important}
 .ah-chip:hover{background:#f4f1e3!important}
 .ah-skriver i{background:#404a3a!important}
-.ah-form{border-top:1px solid #dcd8c3!important;background:#fdfcf3!important}
+.ah-form{border-top:1px solid #dcd8c3!important;background:#fefdf8!important}
 .ah-form input{border:1px solid #dcd8c3!important;color:#000000!important}
 .ah-form input:focus{border-color:#404a3a!important}
 .ah-skicka{background:#404a3a!important}
-.ah-not{color:#7a7a6c!important;background:#fdfcf3!important}
-.ah-bort{border:1px solid #dcd8c3!important;background:#fdfcf3!important;color:#000000!important;box-shadow:0 2px 8px rgba(0,0,0,.2)!important}
+.ah-not{color:#7a7a6c!important;background:#fefdf8!important}
+.ah-bort{border:1px solid #dcd8c3!important;background:#fefdf8!important;color:#000000!important;box-shadow:0 2px 8px rgba(0,0,0,.2)!important}
 .ah-bort:hover{background:#f4f1e3!important}
 .ah-bort:focus-visible{outline:2px solid #404a3a!important}
 </style>
@@ -759,53 +759,53 @@ h1,h2,h3,h4,.kol__kort strong,.fq summary,.fot h3,.fot h4,.fot__rub,.kf h2{font-
 html body .hero h1,html body .kol__topp h2,html body main h2{font-weight:400!important}
 .fot--hv b{font-family:var(--rubrik)!important;font-weight:400!important;font-size:21px}
 .fq__grupp h3{font-family:var(--text)!important;font-weight:600!important;color:#404a3a!important}
-.fot--hv .fot__form button,.fot--hv .fot__ahmed a{background:#fdfcf3!important;color:#000!important}
+.fot--hv .fot__form button,.fot--hv .fot__ahmed a{background:#fefdf8!important;color:#000!important}
 .fot--hv .fot__form button:hover,.fot--hv .fot__ahmed a:hover{background:#ffffff!important}
 </style>
 <style>/* Sidfot A (2026-12-17): stort löfte, e-post som en linje, tre kolumner. Formuläret [data-fot-form] #fot-epost är oförändrat */
-.fa{background:#404a3a;color:#fdfcf3;font:400 16px/1.5 var(--text)}
+.fa{background:#404a3a;color:#fefdf8;font:400 16px/1.5 var(--text)}
 .fa a{color:inherit;text-decoration:none}
 .fa .u-dold{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .fa__inre{max-width:1280px;margin:0 auto;padding:120px 6vw 36px}
-.fa__topp{display:grid;grid-template-columns:7fr 5fr;gap:96px;align-items:end;padding-bottom:96px;border-bottom:1px solid rgba(253,252,243,.18)}
-.fa__topp h2{font:400 clamp(42px,3.2vw + 14px,64px)/1.05 var(--rubrik);letter-spacing:-.01em;margin:0;color:#fdfcf3;max-width:11em;text-wrap:balance}
-.fa__brev p{margin:0 0 22px;font-size:17px;color:rgba(253,252,243,.75)}
+.fa__topp{display:grid;grid-template-columns:7fr 5fr;gap:96px;align-items:end;padding-bottom:96px;border-bottom:1px solid rgba(254,253,248,.18)}
+.fa__topp h2{font:400 clamp(42px,3.2vw + 14px,64px)/1.05 var(--rubrik);letter-spacing:-.01em;margin:0;color:#fefdf8;max-width:11em;text-wrap:balance}
+.fa__brev p{margin:0 0 22px;font-size:17px;color:rgba(254,253,248,.75)}
 .fa__brev p a,.fa__ul{text-decoration:underline!important;text-underline-offset:4px;text-decoration-thickness:1px}
-.fa .fa__form{display:flex;align-items:center;gap:16px;border-bottom:1px solid rgba(253,252,243,.55);padding-bottom:6px;margin:0}
-.fa .fa__form input{flex:1;min-width:0;background:transparent;border:0;border-radius:0;padding:10px 0;font:400 18px/1.4 var(--text);color:#fdfcf3;outline:none;box-shadow:none}
-.fa .fa__form input::placeholder{color:rgba(253,252,243,.55)}
-.fa .fa__form:focus-within{border-bottom-color:#fdfcf3}
-.fa .fa__form button{background:none;border:0;padding:10px 0;font:500 16px/1 var(--text);color:#fdfcf3;cursor:pointer;height:auto}
+.fa .fa__form{display:flex;align-items:center;gap:16px;border-bottom:1px solid rgba(254,253,248,.55);padding-bottom:6px;margin:0}
+.fa .fa__form input{flex:1;min-width:0;background:transparent;border:0;border-radius:0;padding:10px 0;font:400 18px/1.4 var(--text);color:#fefdf8;outline:none;box-shadow:none}
+.fa .fa__form input::placeholder{color:rgba(254,253,248,.55)}
+.fa .fa__form:focus-within{border-bottom-color:#fefdf8}
+.fa .fa__form button{background:none;border:0;padding:10px 0;font:500 16px/1 var(--text);color:#fefdf8;cursor:pointer;height:auto}
 .fa .fa__form button:hover{text-decoration:underline;text-underline-offset:4px}
-.fa .fa__form button:focus-visible,.fa a:focus-visible{outline:2px solid #fdfcf3;outline-offset:3px}
+.fa .fa__form button:focus-visible,.fa a:focus-visible{outline:2px solid #fefdf8;outline-offset:3px}
 .fa__val{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
-.fa__val .fa__knapp{display:inline-block;padding:14px 24px;border-radius:4px;background:#fdfcf3;color:#000;font:500 15px/1.2 var(--text);transition:background .15s}
+.fa__val .fa__knapp{display:inline-block;padding:14px 24px;border-radius:4px;background:#fefdf8;color:#000;font:500 15px/1.2 var(--text);transition:background .15s}
 .fa__val .fa__knapp:hover{background:#fff}
-.fa__val .fa__lank{font:400 15px/1.2 var(--text);color:#fdfcf3;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.fa__val .fa__lank{font:400 15px/1.2 var(--text);color:#fefdf8;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .fa__val .fa__lank:hover{text-decoration-thickness:2px}
 .fa__mitt{display:grid;grid-template-columns:4fr 2fr 2fr 2fr;gap:40px;padding:64px 0 90px}
 .fa__kontakt img{height:26px;width:auto;filter:brightness(0) invert(1);margin:0}
-.fa__kontakt p{margin:22px 0 0;line-height:1.8;color:rgba(253,252,243,.78)}
-.fa__kol h3{font:400 22px/1.2 var(--rubrik);margin:0 0 18px;color:#fdfcf3}
-.fa__kol a{display:block;margin:0 0 10px;color:rgba(253,252,243,.78)}
-.fa__kol a:hover,.fa__kontakt a:hover{color:#fdfcf3}
-.fa__botten{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:rgba(253,252,243,.6)}
+.fa__kontakt p{margin:22px 0 0;line-height:1.8;color:rgba(254,253,248,.78)}
+.fa__kol h3{font:400 22px/1.2 var(--rubrik);margin:0 0 18px;color:#fefdf8}
+.fa__kol a{display:block;margin:0 0 10px;color:rgba(254,253,248,.78)}
+.fa__kol a:hover,.fa__kontakt a:hover{color:#fefdf8}
+.fa__botten{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:rgba(254,253,248,.6)}
 @media(max-width:900px){.fa__inre{padding:80px 22px 32px}.fa__topp{grid-template-columns:1fr;gap:40px;padding-bottom:64px}.fa__topp h2{font-size:46px}.fa__mitt{grid-template-columns:1fr 1fr;gap:40px 24px;padding:48px 0 64px}.fa__kontakt{grid-column:1/-1}}
 </style>
 <style>/* Menyraden (2026-12-18): följer med som förut, med suddig genomskinlig bakgrund. Över filmen/bilden en lätt mörk ton, efter skroll ljust frostat glas */
 .huvud{-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);transition:background-color .3s ease,box-shadow .3s ease}
 .huvud:not(.fast){background:rgba(20,22,18,.16)!important;box-shadow:0 1px 0 rgba(255,255,255,.12)!important}
-.huvud.fast{background:rgba(253,252,243,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
+.huvud.fast{background:rgba(254,253,248,.72)!important;box-shadow:0 1px 0 rgba(0,0,0,.06)!important}
 </style>
 <style>/* Startsidan (2026-12-18): rad med tre löften under toppbilden och köksavsnittet i ny layout. Rad med tre löften + redaktionell sektion. Gäller bara .nk-* */
 .nk-inre{max-width:1280px;margin:0 auto;padding:0 6vw;box-sizing:content-box}
 .nk-etikett{font:500 14px/1.3 var(--text)!important;color:#7a7a6c!important;margin:0 0 10px!important;letter-spacing:0;text-transform:none}
-.nk-rad{background:#fdfcf3;padding:0}
+.nk-rad{background:#fefdf8;padding:0}
 .nk-rad__g{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #dcd8c3}
 .nk-rad__g>div{padding:34px 32px 38px 0}
 .nk-rad__g>div+div{padding-left:32px;border-left:1px solid #dcd8c3}
 .nk-rad__g p:not(.nk-etikett){margin:0;font:400 17px/1.5 var(--text);color:#000;max-width:24em}
-.nk-sek{background:#fdfcf3;padding:120px 0 130px}
+.nk-sek{background:#fefdf8;padding:120px 0 130px}
 .nk-topp{display:grid;grid-template-columns:3fr 7fr;gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid #dcd8c3;margin-bottom:24px}
 .nk-topp>div{grid-column:2}
 .nk-topp h2{font:400 clamp(32px,3.4vw,52px)/1.1 var(--rubrik)!important;letter-spacing:-.01em!important;margin:0!important;color:#000;max-width:17em;text-wrap:balance}
